@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diana Maarof — Senior Product Designer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       CURSOR  (desktop)
+       ══════════════════════════════════════════ -->
+  <div id="cursor-dot"  aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- ══════════════════════════════════════════
+       LOADER
+       ══════════════════════════════════════════ -->
+  <div class="loader-parent" id="loader" aria-hidden="true">
+    <div class="over-lay-block"></div>
+    <p class="lt-1 loader-text">Award winning <span class="out-line">Designer</span> London <span class="out-line">UK </span>Award winning <span class="out-line">Designer</span> London <span class="out-line">UK</span></p>
+    <p class="lt-2 loader-text">Webflow <span class="out-line">specialist</span> Interactive <span class="out-line">storyteller </span>Webflow <span class="out-line">specialist </span>Interactive <span class="out-line">storyteller</span></p>
+    <p class="lt-3 loader-text">Brand<span class="out-line"> Print </span>digital<span class="out-line"> UX/UI </span>Brand<span class="out-line"> Print </span>digital<span class="out-line"> UX/UI </span>Brand<span class="out-line"> Print </span>digital<span class="out-line"> UX/UI</span></p>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       BG WATERMARK  (desktop)
+       ══════════════════════════════════════════ -->
+  <div class="bg-text-parent" aria-hidden="true">
+    <span class="sp-lg" id="sp-lg-text">Diana - Maarof - Diana - Maarof -</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       ROTATING CURSOR SVG  (desktop)
+       ══════════════════════════════════════════ -->
+  <svg id="scroll-svg" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <path id="circlePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
+    </defs>
+    <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+    <circle cx="60" cy="60" r="10" fill="white"/>
+    <text fill="white" font-size="10" font-family="Helvetica Neue,sans-serif" letter-spacing="3.5">
+      <textPath href="#circlePath">DIANA MAAROF · DIANA MAAROF · </textPath>
+    </text>
+  </svg>
+
+  <!-- ══════════════════════════════════════════
+       NAV
+       ══════════════════════════════════════════ -->
+  <nav class="nav-bar" aria-label="Main navigation">
+    <a href="#" class="logo-main">Diana Maarof<span class="logo-sm">®</span></a>
+    <button class="menu-parent" id="menu-btn" aria-label="Open menu" aria-expanded="false">
+      <div class="menu-bar-1"></div>
+      <div class="menu-bar-2"></div>
+    </button>
+  </nav>
+
+  <!-- ══════════════════════════════════════════
+       MENU OVERLAY
+       ══════════════════════════════════════════ -->
+  <div class="menu-overlay" id="menu-overlay" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
+    <div class="menu-col">
+      <ul class="menu-list" role="list">
+        <li><a href="#"  class="menu-link" style="transition-delay:.08s">About</a></li>
+        <li><a href="#"  class="menu-link" style="transition-delay:.16s">Projects</a></li>
+        <li><button      class="menu-link" id="close-menu-btn" style="transition-delay:.24s">Close</button></li>
+      </ul>
+      <div class="menu-footer">
+        <p class="sm-menu-txt">Stay in touch</p>
+        <div class="s-links">
+          <a href="https://www.linkedin.com/in/diana-maarof"        target="_blank" rel="noopener" class="s-link">LinkedIn</a> —
+          <a href="https://www.instagram.com/diana.maarof/"          target="_blank" rel="noopener" class="s-link">Instagram</a> —
+          <a href="https://dribbble.com/dianamaarof"                 target="_blank" rel="noopener" class="s-link">Dribbble</a>
+        </div>
+      </div>
+    </div>
+    <div class="menu-contact">
+      <div class="contact-half" style="background:var(--color-contact-1)">
+        <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d8fd1a1b2bf2b0fdc9c48b9_smile.png" class="c-icon" alt="" loading="lazy">
+        <a href="mailto:hello@dianamaarof.com" class="contact-link">Say<br>Hello!</a>
+        <span class="c-num">01</span>
+      </div>
+      <div class="contact-half" style="background:var(--color-contact-2)">
+        <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d8fd3a8ae0022aa10590b9c_bomb.png" class="c-icon" alt="" loading="lazy">
+        <a href="mailto:hello@dianamaarof.com" class="contact-link">Start a<br>Project</a>
+        <span class="c-num">02</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       DESKTOP — FIXED IMAGE PANEL
+       ══════════════════════════════════════════ -->
+  <div class="content-parent-1" aria-hidden="true">
+    <div class="port-section">
+      <div class="port-image-parent" id="img-parent">
+
+        <div class="image-slide active" id="slide-0">
+          <div class="img-child-1">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ce7a0b3ae10f41918_port-1-min.png"   alt="" class="float-img"   loading="eager">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291da491ddb57f3ce037_port-1.1-min.png" alt="" class="float-img-1" loading="eager">
+          </div>
+        </div>
+
+        <div class="image-slide" id="slide-1">
+          <div class="img-child-1">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291c166f62a8fd978ee8_port-2.2-min.png" alt="" class="float-img"   loading="lazy">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ceaeaab308d516fad_port-2-min.png"   alt="" class="float-img-1" loading="lazy">
+          </div>
+        </div>
+
+        <div class="image-slide" id="slide-2">
+          <div class="img-child-1">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291c166f62765c978ee9_port-3.3-min.png" alt="" class="float-img"   loading="lazy">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291c7a2a6e554a80c59f_port-3-min.png"   alt="" class="float-img-1" loading="lazy">
+          </div>
+        </div>
+
+        <div class="image-slide" id="slide-3">
+          <div class="img-child-1">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ca491dd356c3ce034_port-4.4-min.png"  alt="" class="float-img"   loading="lazy">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9521b5cc4fb90dfb8a75ad_Port-img-7-min.png" alt="" class="float-img-1" loading="lazy">
+          </div>
+        </div>
+
+        <div class="image-slide" id="slide-4">
+          <div class="img-child-1">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291de7a0b3d1c3f41a9c_prot-5.5-min.png" alt="" class="float-img"   loading="lazy">
+            <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ca491dd7e8f3ce035_port-5-min.png"   alt="" class="float-img-1" loading="lazy">
+          </div>
+        </div>
+
+      </div><!-- /img-parent -->
+
+      <!-- Progress bar -->
+      <div class="scroll-bar-parent-1" aria-hidden="true">
+        <span class="num-sm _1">01</span>
+        <span class="num-sm _2">05</span>
+        <div class="scroll-bar-child-1" id="progress-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       DESKTOP — SCROLL HEIGHT TRIGGER +
+       HORIZONTAL PROJECT NAME STRIP
+       ══════════════════════════════════════════ -->
+  <div id="scroll-height-trigger">
+    <div class="scroll-wrapper-p" id="scroll-wrapper-p" aria-hidden="true">
+      <div class="project-parent">
+        <div class="text-hide-project">
+          <a href="https://joseph-berry-old.webflow.io/the-goonies" class="link-main-port">The<br>Goonies</a>
+        </div>
+      </div>
+      <div class="project-parent">
+        <div class="text-hide-project">
+          <a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="link-main-port">Green<br>Butcher</a>
+        </div>
+      </div>
+      <div class="project-parent">
+        <div class="text-hide-project">
+          <a href="https://joseph-berry-old.webflow.io/statmetrix" class="link-main-port">Stat<br>Metrix</a>
+        </div>
+      </div>
+      <div class="project-parent">
+        <div class="text-hide-project">
+          <a href="https://joseph-berry-old.webflow.io/ryan-nelson" class="link-main-port">Ryan<br>Nelson</a>
+        </div>
+      </div>
+      <div class="project-parent">
+        <div class="text-hide-project">
+          <a href="https://joseph-berry-old.webflow.io/iconic-interiors" class="link-main-port">Iconic<br>Interiors</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       MOBILE — STACKED PROJECT CARDS
+       ══════════════════════════════════════════ -->
+  <!-- ══════════════════════════════════════════
+       MOBILE — HERO MARQUEE  (replaces fullscreen
+       horizontal scroll on small screens)
+       ══════════════════════════════════════════ -->
+  <div class="mobile-hero" aria-hidden="true">
+    <div class="marquee-row">
+      <div class="marquee-track">
+        <span class="marquee-text">Award Winning</span><span class="marquee-text is-outline">Designer</span>
+        <span class="marquee-text">London UK</span><span class="marquee-text is-outline">UX/UI</span>
+        <span class="marquee-text">Award Winning</span><span class="marquee-text is-outline">Designer</span>
+        <span class="marquee-text">London UK</span><span class="marquee-text is-outline">UX/UI</span>
+      </div>
+    </div>
+    <div class="marquee-row">
+      <div class="marquee-track">
+        <span class="marquee-text is-outline">Webflow</span><span class="marquee-text">Specialist</span>
+        <span class="marquee-text is-outline">Interactive</span><span class="marquee-text">Storyteller</span>
+        <span class="marquee-text is-outline">Webflow</span><span class="marquee-text">Specialist</span>
+        <span class="marquee-text is-outline">Interactive</span><span class="marquee-text">Storyteller</span>
+      </div>
+    </div>
+    <div class="marquee-row">
+      <div class="marquee-track">
+        <span class="marquee-text">Brand</span><span class="marquee-text is-outline">Print</span>
+        <span class="marquee-text">Digital</span><span class="marquee-text is-outline">UX/UI</span>
+        <span class="marquee-text">Brand</span><span class="marquee-text is-outline">Print</span>
+        <span class="marquee-text">Digital</span><span class="marquee-text is-outline">UX/UI</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       MOBILE — STACKED PROJECT CARDS
+       ══════════════════════════════════════════ -->
+  <main class="mobile-projects" id="mobile-projects">
+    <h2 class="sr-only">Selected Projects</h2>
+
+    <div class="mobile-projects-header">
+      <span class="mobile-projects-label">Selected Work</span>
+      <span class="mobile-projects-label">2019 — 2023</span>
+    </div>
+
+    <!-- Card 1 -->
+    <article class="mobile-project-card reveal-card">
+      <a href="https://joseph-berry-old.webflow.io/the-goonies" class="mobile-card-inner">
+        <div class="mobile-card-meta">
+          <span class="mobile-card-num">01</span>
+          <span class="mobile-card-tag">Brand · Digital</span>
+        </div>
+        <div class="mobile-card-img">
+          <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ce7a0b3ae10f41918_port-1-min.png" alt="The Goonies project" loading="lazy">
+        </div>
+        <span class="mobile-card-title">The Goonies</span>
+        <div class="mobile-card-arrow">
+          <span>View project</span>
+          <span class="mobile-card-arrow-icon">↗</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="mobile-project-card reveal-card">
+      <a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="mobile-card-inner">
+        <div class="mobile-card-meta">
+          <span class="mobile-card-num">02</span>
+          <span class="mobile-card-tag">UX/UI · Webflow</span>
+        </div>
+        <div class="mobile-card-img">
+          <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ceaeaab308d516fad_port-2-min.png" alt="Green Butchers project" loading="lazy">
+        </div>
+        <span class="mobile-card-title">Green Butchers</span>
+        <div class="mobile-card-arrow">
+          <span>View project</span>
+          <span class="mobile-card-arrow-icon">↗</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="mobile-project-card reveal-card">
+      <a href="https://joseph-berry-old.webflow.io/statmetrix" class="mobile-card-inner">
+        <div class="mobile-card-meta">
+          <span class="mobile-card-num">03</span>
+          <span class="mobile-card-tag">UX/UI · Dashboard</span>
+        </div>
+        <div class="mobile-card-img">
+          <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291c7a2a6e554a80c59f_port-3-min.png" alt="Statmetrix project" loading="lazy">
+        </div>
+        <span class="mobile-card-title">Statmetrix</span>
+        <div class="mobile-card-arrow">
+          <span>View project</span>
+          <span class="mobile-card-arrow-icon">↗</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="mobile-project-card reveal-card">
+      <a href="https://joseph-berry-old.webflow.io/ryan-nelson" class="mobile-card-inner">
+        <div class="mobile-card-meta">
+          <span class="mobile-card-num">04</span>
+          <span class="mobile-card-tag">Brand · Identity</span>
+        </div>
+        <div class="mobile-card-img">
+          <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9521b5cc4fb90dfb8a75ad_Port-img-7-min.png" alt="Ryan Nelson project" loading="lazy">
+        </div>
+        <span class="mobile-card-title">Ryan Nelson</span>
+        <div class="mobile-card-arrow">
+          <span>View project</span>
+          <span class="mobile-card-arrow-icon">↗</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Card 5 -->
+    <article class="mobile-project-card reveal-card">
+      <a href="https://joseph-berry-old.webflow.io/iconic-interiors" class="mobile-card-inner">
+        <div class="mobile-card-meta">
+          <span class="mobile-card-num">05</span>
+          <span class="mobile-card-tag">Web Design · Webflow</span>
+        </div>
+        <div class="mobile-card-img">
+          <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ca491dd7e8f3ce035_port-5-min.png" alt="Iconic Interiors project" loading="lazy">
+        </div>
+        <span class="mobile-card-title">Iconic Interiors</span>
+        <div class="mobile-card-arrow">
+          <span>View project</span>
+          <span class="mobile-card-arrow-icon">↗</span>
+        </div>
+      </a>
+    </article>
+
+    <!-- Mobile footer -->
+    <div class="mobile-footer">
+      <p class="mobile-footer-label">Want to work together?</p>
+      <button class="mobile-footer-btn" id="mobile-all-projects">All Projects ↗</button>
+      <p class="mobile-footer-copy">© Diana Maarof — Kuala Lumpur, MY</p>
+    </div>
+
+  </main><!-- /mobile-projects -->
+
+  <!-- ══════════════════════════════════════════
+       SCROLL INDICATOR  (desktop)
+       ══════════════════════════════════════════ -->
+  <div class="scroll-indicator" id="scroll-indicator" aria-hidden="true">
+    <div class="scroll-indicator-line"></div>
+    <span>Scroll</span>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       DESKTOP FOOTER
+       ══════════════════════════════════════════ -->
+  <footer class="footer-parent">
+    <button class="footer-txt" id="all-projects-btn">All Projects</button>
+  </footer>
+
+  <!-- ══════════════════════════════════════════
+       ALL PROJECTS ASIDE
+       ══════════════════════════════════════════ -->
+  <aside id="projects-aside" aria-label="All projects" aria-hidden="true">
+    <div class="aside-inner">
+      <button class="aside-close" id="close-aside" aria-label="Close all projects">
+        <span class="aside-close-x" aria-hidden="true"></span>
+        Close
+      </button>
+      <ul class="aside-list" role="list">
+        <li><a href="https://joseph-berry-old.webflow.io/the-goonies"        class="aside-link">The Goonies</a></li>
+        <li><a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="aside-link">Green Butchers</a></li>
+        <li><a href="https://joseph-berry-old.webflow.io/statmetrix"         class="aside-link">Statmetrix</a></li>
+        <li><a href="https://joseph-berry-old.webflow.io/ryan-nelson"        class="aside-link">Ryan Nelson</a></li>
+        <li><a href="https://joseph-berry-old.webflow.io/iconic-interiors"   class="aside-link">Iconic Interiors</a></li>
+      </ul>
+    </div>
+  </aside>
+
+  <!-- ══════════════════════════════════════════
+       JAVASCRIPT
+       ══════════════════════════════════════════ -->
+  <script>
+  (function () {
+    'use strict';
+
+    /* ─────────────────────────────────────────
+       UTILS
+    ───────────────────────────────────────── */
+    const $  = id  => document.getElementById(id);
+    const $$ = sel => document.querySelectorAll(sel);
+    const isMobile = () => window.innerWidth <= 767;
+
+    /* ─────────────────────────────────────────
+       LOADER
+    ───────────────────────────────────────── */
+    const loader = $('loader');
+    window.addEventListener('load', () => {
+      setTimeout(() => loader.classList.add('hide'), 1600);
+    });
+    // Fallback if load fires late
+    setTimeout(() => loader.classList.add('hide'), 3000);
+
+    /* ─────────────────────────────────────────
+       CUSTOM CURSOR  (desktop only)
+    ───────────────────────────────────────── */
+    const dot  = $('cursor-dot');
+    const ring = $('cursor-ring');
+    const svg  = $('scroll-svg');
+
+    let mx = window.innerWidth  / 2;
+    let my = window.innerHeight / 2;
+    let rx = mx, ry = my;
+    let svgAngle = 0;
+    let cursorRAF;
+
+    function initCursor() {
+      document.addEventListener('mousemove', e => {
+        mx = e.clientX; my = e.clientY;
+        dot.style.left = mx + 'px';
+        dot.style.top  = my + 'px';
+        if (svg) {
+          svg.style.left = (mx - 60) + 'px';
+          svg.style.top  = (my - 60) + 'px';
+        }
+      });
+
+      function tickCursor() {
+        rx += (mx - rx) * 0.12;
+        ry += (my - ry) * 0.12;
+        ring.style.left = rx + 'px';
+        ring.style.top  = ry + 'px';
+        svgAngle += 0.45;
+        if (svg) svg.style.transform = `rotate(${svgAngle}deg)`;
+        cursorRAF = requestAnimationFrame(tickCursor);
+      }
+      tickCursor();
+
+      // Expand on interactive elements
+      $$('a, button').forEach(el => {
+        el.addEventListener('mouseenter', () => {
+          dot.classList.add('expanded');
+          ring.classList.add('expanded');
+        });
+        el.addEventListener('mouseleave', () => {
+          dot.classList.remove('expanded');
+          ring.classList.remove('expanded');
+        });
+      });
+    }
+
+    if (!isMobile()) initCursor();
+
+    /* ─────────────────────────────────────────
+       IMAGE TILT + PARALLAX  (desktop only)
+    ───────────────────────────────────────── */
+    const imgParent = $('img-parent');
+
+    function handleImageTilt(e) {
+      const rx2 =  ((e.clientX / window.innerWidth)  - 0.5) * 10;
+      const ry2 = -((e.clientY / window.innerHeight) - 0.5) * 10;
+      imgParent.style.transform = `rotateX(${ry2}deg) rotateY(${rx2}deg)`;
+
+      const px = (e.clientX / window.innerWidth  - 0.5) * 36;
+      const py = (e.clientY / window.innerHeight - 0.5) * 36;
+      $$('.float-img').forEach(i  => { i.style.transform = `translate(${px}px,${-py}px)`; });
+      $$('.float-img-1').forEach(i => { i.style.transform = `translate(${-px}px,${py}px)`; });
+    }
+
+    if (!isMobile() && imgParent) {
+      document.addEventListener('mousemove', handleImageTilt);
+    }
+
+    /* ─────────────────────────────────────────
+       HORIZONTAL SCROLL  (desktop only)
+    ───────────────────────────────────────── */
+    const wrapper      = $('scroll-wrapper-p');
+    const trigger      = $('scroll-height-trigger');
+    const spLg         = $('sp-lg-text');
+    const progressBar  = $('progress-bar');
+    const scrollIndic  = $('scroll-indicator');
+    const slides       = $$('.image-slide');
+    const NUM_PANELS   = 5;
+    let   currentSlide = 0;
+
+    function onScroll() {
+      if (isMobile()) return;
+
+      const scrollTop = window.scrollY;
+      const maxScroll = trigger.offsetHeight - window.innerHeight;
+      const progress  = Math.max(0, Math.min(1, scrollTop / maxScroll));
+
+      // Slide project name strip left
+      wrapper.style.transform = `translateX(${-progress * (NUM_PANELS - 1) * 100}vw)`;
+
+      // Drift bg watermark
+      if (spLg) spLg.style.transform = `translateX(${progress * -28}%)`;
+
+      // Progress bar
+      if (progressBar) progressBar.style.width = (progress * 100) + '%';
+
+      // Hide scroll indicator after first scroll
+      if (scrollIndic) {
+        scrollIndic.classList.toggle('hidden', scrollTop > 60);
+      }
+
+      // Swap active image slide
+      const idx = Math.min(NUM_PANELS - 1, Math.floor(progress * NUM_PANELS + 0.18));
+      if (idx !== currentSlide) {
+        slides[currentSlide].classList.remove('active');
+        slides[idx].classList.add('active');
+        currentSlide = idx;
+      }
+    }
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+
+    /* ─────────────────────────────────────────
+       MOBILE CARD SCROLL REVEAL
+    ───────────────────────────────────────── */
+    function initCardReveal() {
+      const cards = $$('.reveal-card');
+      if (!cards.length) return;
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12 });
+
+      cards.forEach(card => observer.observe(card));
+    }
+
+    if (isMobile()) initCardReveal();
+
+    /* ─────────────────────────────────────────
+       MENU
+    ───────────────────────────────────────── */
+    const menuBtn      = $('menu-btn');
+    const menuOverlay  = $('menu-overlay');
+    const closeMenuBtn = $('close-menu-btn');
+    const bar1         = menuBtn.querySelector('.menu-bar-1');
+    const bar2         = menuBtn.querySelector('.menu-bar-2');
+
+    function openMenu() {
+      menuOverlay.classList.add('open');
+      menuOverlay.setAttribute('aria-hidden', 'false');
+      menuBtn.setAttribute('aria-expanded', 'true');
+      bar1.style.transform = 'translateY(3.5px) rotate(45deg)';
+      bar2.style.transform = 'translateY(-3.5px) rotate(-45deg)';
+      // Trap scroll on mobile
+      if (isMobile()) document.body.style.overflow = 'hidden';
+    }
+
+    function closeMenu() {
+      menuOverlay.classList.remove('open');
+      menuOverlay.setAttribute('aria-hidden', 'true');
+      menuBtn.setAttribute('aria-expanded', 'false');
+      bar1.style.transform = '';
+      bar2.style.transform = '';
+      if (isMobile()) document.body.style.overflow = '';
+    }
+
+    menuBtn.addEventListener('click', () =>
+      menuOverlay.classList.contains('open') ? closeMenu() : openMenu()
+    );
+    closeMenuBtn.addEventListener('click', closeMenu);
+
+    /* ─────────────────────────────────────────
+       ALL PROJECTS ASIDE
+    ───────────────────────────────────────── */
+    const aside         = $('projects-aside');
+    const allBtn        = $('all-projects-btn');
+    const mobileAllBtn  = $('mobile-all-projects');
+    const closeAsideBtn = $('close-aside');
+
+    // Declare as functions so Escape handler can reference them safely
+    function openAside() {
+      aside.classList.add('open');
+      aside.setAttribute('aria-hidden', 'false');
+      if (isMobile()) document.body.style.overflow = 'hidden';
+    }
+    function closeAside() {
+      aside.classList.remove('open');
+      aside.setAttribute('aria-hidden', 'true');
+      if (isMobile()) document.body.style.overflow = '';
+    }
+
+    if (allBtn)        allBtn.addEventListener('click', openAside);
+    if (mobileAllBtn)  mobileAllBtn.addEventListener('click', openAside);
+    if (closeAsideBtn) closeAsideBtn.addEventListener('click', closeAside);
+
+    // Swipe-down to close aside on mobile
+    let touchStartY = 0;
+    aside.addEventListener('touchstart', e => {
+      touchStartY = e.touches[0].clientY;
+    }, { passive: true });
+    aside.addEventListener('touchend', e => {
+      const dy = e.changedTouches[0].clientY - touchStartY;
+      if (dy > 60) closeAside();
+    }, { passive: true });
+
+    /* ─────────────────────────────────────────
+       KEYBOARD — Escape closes overlays
+    ───────────────────────────────────────── */
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Escape') return;
+      closeMenu();
+      closeAside();
+    });
+
+    /* ─────────────────────────────────────────
+       RESIZE — re-run scroll calc, re-init
+       mobile/desktop features if breakpoint
+       is crossed
+    ───────────────────────────────────────── */
+    let lastMobile = isMobile();
+    let resizeTimer;
+
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        const nowMobile = isMobile();
+
+        if (nowMobile !== lastMobile) {
+          lastMobile = nowMobile;
+          // Re-init cursor on switch to desktop
+          if (!nowMobile) {
+            initCursor();
+            document.addEventListener('mousemove', handleImageTilt);
+          } else {
+            cancelAnimationFrame(cursorRAF);
+            document.removeEventListener('mousemove', handleImageTilt);
+            initCardReveal();
+          }
+          // Reset horizontal scroll state
+          currentSlide = 0;
+          slides.forEach((s, i) => {
+            s.classList.toggle('active', i === 0);
+          });
+          if (wrapper) wrapper.style.transform = '';
+        }
+
+        onScroll();
+      }, 120);
+    });
+
+  })();
+  </script>
+
+</body>
+</html>
