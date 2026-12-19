@@ -77,6 +77,8 @@ ul { list-style: none; }
 }
 .p-figure strong { color: var(--color-white); font-weight: 500; letter-spacing: .04em; }
 .p-figure img { width: 100%; height: 100%; object-fit: cover; border-radius: 12px; }
+.p-figure.has-img { aspect-ratio: auto; display: block; }
+.p-figure.has-img img { height: auto; object-fit: contain; display: block; }
 .p-figure.has-img { border: none; padding: 0; background: none; }
 
 /* ── SECTIONS ── */
