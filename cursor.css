@@ -1,0 +1,66 @@
+/* ============================================================
+   CURSOR — shared by every page (home + case studies)
+   Needs tokens.css (cursor sizes, --z-cursor) loaded first.
+   Markup is injected by cursor.js, so pages need no cursor HTML.
+   Theme colours live in theme-light.css.
+   ============================================================ */
+/* ============================================================
+   DOT + TRAILING RING  (desktop only)
+   ============================================================ */
+#cursor-dot,
+#cursor-ring {
+  position: fixed;
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  will-change: left, top;
+  mix-blend-mode: difference;
+}
+#cursor-dot {
+  width: var(--cursor-dot);
+  height: var(--cursor-dot);
+  background: var(--color-white);
+  transition: width var(--dur-fast), height var(--dur-fast);
+}
+#cursor-ring {
+  width: var(--cursor-ring);
+  height: var(--cursor-ring);
+  border: 1px solid rgba(255,255,255,0.35);
+  transition: width var(--dur-mid), height var(--dur-mid);
+}
+#cursor-dot.expanded  { width: var(--cursor-dot-hover);  height: var(--cursor-dot-hover);  }
+#cursor-ring.expanded { width: var(--cursor-ring-hover); height: var(--cursor-ring-hover); }
+
+@media (max-width: 767px) {
+  #cursor-dot, #cursor-ring { display: none; }
+}
+
+
+/* ============================================================
+   ROTATING SCROLL SVG  (desktop only)
+   ============================================================ */
+#scroll-svg {
+  position: fixed;
+  width: var(--scroll-svg-size);
+  height: var(--scroll-svg-size);
+  pointer-events: none;
+  z-index: var(--z-content);
+  top: 0; left: 0;
+  will-change: transform;
+  transition: opacity var(--dur-mid);
+}
+@media (max-width: 767px) { #scroll-svg { display: none; } }
+
+
+/* Hide the system cursor wherever the custom one is running */
+@media (min-width: 768px) {
+  html.has-cursor, html.has-cursor body,
+  html.has-cursor a, html.has-cursor button { cursor: none; }
+}
+
+/* Hidden until the first mouse move so it doesn't sit in the corner */
+#cursor-dot, #cursor-ring, #scroll-svg { opacity: 0; }
+html.cursor-live #cursor-dot,
+html.cursor-live #cursor-ring,
+html.cursor-live #scroll-svg { opacity: 1; }
