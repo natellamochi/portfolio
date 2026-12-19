@@ -1,0 +1,91 @@
+/* ============================================================
+   DIANA MAAROF — LIGHT THEME (concept)
+   Load AFTER tokens.css and styles.css:
+
+     <link rel="stylesheet" href="tokens.css">
+     <link rel="stylesheet" href="styles.css">
+     <link rel="stylesheet" href="theme-light.css">
+
+   In the dark theme, --color-white is the foreground (text, lines,
+   outlines) and --color-bg is the page. This file simply swaps
+   what those two names point to, so every component that already
+   uses the tokens flips automatically. The rest of the file only
+   fixes the few places where colour was hard-coded.
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+
+  /* ── Core swap ── */
+  --color-bg:           #f5f3ee;   /* paper (was #000) */
+  --color-white:        #0a0a0a;   /* ink   (was #fff) */
+
+  /* ── Surfaces & lines ── */
+  --color-surface:      #efece5;
+  --color-surface-2:    #e8e5dd;
+  --color-border:       #dcd8cf;
+  --color-white-dim:    rgba(10,10,10,0.15);
+  --color-white-faint:  rgba(10,10,10,0.06);
+
+  /* ── Secondary text ── */
+  --color-muted:        #6b6860;
+  --color-muted-light:  #55534c;
+
+  /* ── Accent (kept — reads well on both) ── */
+  --color-accent:       #d6292a;
+  --color-accent-hover: #b81f20;
+
+  /* ── Menu contact panels: light → dark ── */
+  --color-contact-1:    #0d0d0d;
+  --color-contact-2:    #1b1b1b;
+  --color-contact-ink:  #f5f3ee;   /* outlined text on those panels */
+
+  /* ── Progress bar track ── */
+  --progress-track:     #d2cfc6;
+}
+
+html { background: var(--color-bg); }
+
+/* ── Selection: ink on paper, inverted ── */
+::selection      { color: var(--color-bg); background: var(--color-white); }
+::-moz-selection { color: var(--color-bg); background: var(--color-white); }
+
+
+/* ============================================================
+   CURSOR
+   Keep the difference blend with a white dot: it reads as ink on
+   the paper background and flips to light over the dark panels.
+   ============================================================ */
+#cursor-dot  { background: #fff; }
+#cursor-ring { border-color: rgba(255,255,255,0.55); }
+
+/* Rotating "name" ring — colours are set as SVG attributes in the
+   HTML, so override them here */
+#scroll-svg text            { fill: var(--color-white); }
+#scroll-svg circle:first-of-type { stroke: rgba(10,10,10,0.22); }
+#scroll-svg circle:last-of-type  { fill: var(--color-white); }
+
+
+/* ============================================================
+   MENU OVERLAY — contact panels are dark in this theme
+   ============================================================ */
+.contact-half { border-color: rgba(245,243,238,0.08); }
+.c-icon       { filter: invert(1); opacity: 0.7; }
+.c-num        { color: var(--color-muted-light); }
+.contact-link:hover { color: var(--color-contact-ink); }
+
+
+/* ============================================================
+   MOBILE
+   ============================================================ */
+@media (max-width: 767px) {
+  /* Nav fade so the logo stays readable over content */
+  .nav-bar {
+    background: linear-gradient(
+      to bottom,
+      rgba(245,243,238,0.92) 0%,
+      rgba(245,243,238,0)    100%
+    );
+  }
+  .mobile-footer-btn { border-color: rgba(10,10,10,0.28); }
+}

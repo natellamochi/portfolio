@@ -29,7 +29,7 @@
   --text-logo:     16px;
   --text-nav:      11px;
   --text-hero:     10vw;
-  --text-menu:     clamp(48px, 7vw, 90px);
+  --text-menu:     clamp(44px, 5.4vw, 80px);
   --text-aside:    clamp(36px, 6vw, 80px);
   --text-bg:       350px;
   --text-loader:   clamp(28px, 4.5vw, 68px);

@@ -427,7 +427,8 @@ button {
 .scroll-bar-parent-1 {
   position: absolute;
   bottom: 49px;
-  right: 0;
+  left: 50%;
+  transform: translateX(-50%);
   width: var(--progress-w);
   height: var(--progress-h);
   background: var(--progress-track);
