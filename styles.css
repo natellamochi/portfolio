@@ -80,6 +80,7 @@ button {
   transform: translateY(-100%);
   pointer-events: none;
 }
+html.no-loader .loader-parent { display: none; }
 .loader-row { overflow: hidden; white-space: nowrap; }
 .loader-track {
   display: inline-flex;

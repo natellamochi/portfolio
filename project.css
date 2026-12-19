@@ -19,13 +19,21 @@ ul { list-style: none; }
 /* ── NAV ── */
 .p-nav {
   position: fixed; top: 0; left: 0; right: 0; z-index: 50;
-  display: flex; justify-content: space-between; align-items: center;
-  padding: var(--nav-padding-top) var(--nav-padding-side);
-  padding-bottom: 28px;
+  display: flex; justify-content: space-between; align-items: flex-start;
+  padding: var(--nav-padding-top) var(--nav-padding-side) 28px;
   background: linear-gradient(to bottom, var(--color-bg) 72%, transparent);
 }
-.p-nav a { font-size: var(--text-logo); }
-.p-nav .p-back { color: var(--color-muted-light); transition: color .25s; }
+/* Logo: identical to the home page header */
+.logo-main {
+  color: var(--color-white);
+  font-family: var(--font-ui);
+  font-size: var(--text-logo);
+  font-weight: var(--weight-regular);
+  letter-spacing: var(--tracking-normal);
+  line-height: 1;
+}
+.logo-sm { font-size: 10px; vertical-align: super; }
+.p-nav .p-back { font-size: var(--text-logo); line-height: 1; color: var(--color-muted-light); transition: color .25s; }
 .p-nav .p-back:hover { color: var(--color-white); }
 
 /* ── HERO ── */

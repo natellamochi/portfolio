@@ -22,7 +22,7 @@
   --color-contact-ink:   #000000;
 
   /* ── TYPOGRAPHY ── */
-  --font-display:  'Monument Extended', 'Helvetica Neue', Helvetica, sans-serif;
+  --font-display:  'Helvetica Neue', Helvetica, Arial, sans-serif;
   --font-heading:  'Playfair Display', Georgia, 'Times New Roman', serif;
   --font-ui:       'Helvetica Neue', Helvetica, Arial, sans-serif;
 
@@ -141,7 +141,7 @@
     --text-menu:         clamp(36px, 11vw, 64px);
     --text-aside:        clamp(28px, 9vw, 52px);
     --text-bg:           120px;
-    --text-loader:       clamp(16px, 5.5vw, 28px);
+    --text-loader:       clamp(36px, 12vw, 56px);
     --text-label:        10px;
     --text-contact:      clamp(22px, 7vw, 36px);
 
