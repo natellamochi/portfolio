@@ -257,12 +257,13 @@ button {
 }
 .menu-list { margin-bottom: var(--space-8); }
 .menu-list li {
-  overflow: hidden;
+  overflow: visible;
+  clip-path: inset(0 -20% 0 -5%);
   margin-bottom: var(--space-1);
 }
 .menu-link {
   display: inline-block;
-  font-family: var(--font-ui);
+  font-family: var(--font-heading);
   font-size: var(--text-menu);
   font-weight: var(--weight-bold);
   color: var(--color-white);
@@ -270,15 +271,16 @@ button {
   line-height: var(--leading-normal);
   letter-spacing: var(--tracking-tight);
   transform: translateY(110%);
+  transform-origin: left center;
   transition: transform var(--dur-slow) var(--ease-smooth),
-              color var(--dur-fast);
+              scale 0.45s cubic-bezier(.22, 1, .36, 1);
   cursor: none;
 }
 .menu-overlay.open .menu-link { transform: translateY(0); }
-.menu-link:hover {
-  color: transparent;
-  -webkit-text-stroke: 1px var(--color-white);
-}
+.menu-link:hover,
+.menu-link:focus-visible { scale: 1.08; transition-delay: 0s !important; }
+
+@media (prefers-reduced-motion: reduce) { .menu-link { transition: none; } .menu-link:hover { scale: 1; } }
 
 .menu-footer { margin-top: auto; }
 .sm-menu-txt {
@@ -301,13 +303,14 @@ button {
   flex-direction: column;
 }
 .contact-half {
+  position: relative;
   flex: 1;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: flex-start;
   padding: 0 12%;
-  gap: var(--space-5);
+  gap: 0;
   border-bottom: 1px solid rgba(0,0,0,0.07);
 }
 .contact-half:last-child { border-bottom: none; }
@@ -326,6 +329,9 @@ button {
 }
 .contact-link:hover { color: var(--color-contact-ink); }
 .c-num {
+  position: absolute;
+  left: 12%;
+  bottom: var(--space-4);
   font-size: var(--text-label);
   color: var(--color-muted);
   letter-spacing: var(--tracking-wide);
@@ -488,7 +494,7 @@ button {
   display: block;
   color: var(--color-white);
   text-transform: uppercase;
-  font-family: var(--font-display);
+  font-family: var(--font-heading);
   font-size: var(--text-hero);
   font-weight: var(--weight-black);
   line-height: var(--leading-tight);
@@ -624,7 +630,7 @@ button {
   /* Title */
   .mobile-card-title {
     display: block;
-    font-family: var(--font-display);
+    font-family: var(--font-heading);
     font-size: clamp(38px, 12vw, 68px);
     font-weight: var(--weight-black);
     color: var(--color-white);
