@@ -1054,14 +1054,16 @@ button {
 
 
 /* Burger stays clickable above the open menu so it closes in the same spot */
-body:has(.menu-overlay.open) .nav-bar { z-index: calc(var(--z-menu) + 1); }
+body.menu-open .nav-bar { z-index: calc(var(--z-menu) + 1); }
 @media (min-width: 768px) {
   .menu-parent[aria-expanded="true"] .menu-bar-1,
   .menu-parent[aria-expanded="true"] .menu-bar-2 { background: var(--color-contact-ink); }
 }
 @media (min-width: 768px) {
-  body:has(.menu-overlay.open) .logo-main { opacity: 0; pointer-events: none; }
+  body.menu-open .logo-main { opacity: 0; pointer-events: none; }
 }
 @media (max-width: 767px) {
   .c-num { left: var(--nav-padding-side); }
 }
+
+.mobile-card-arrow-icon { font-variant-emoji: text; font-family: 'Helvetica Neue', Arial, sans-serif; }
