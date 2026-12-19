@@ -44,11 +44,9 @@ ul { list-style: none; }
 }
 .p-title em {
   font-style: italic; font-weight: 700;
-  background: var(--color-accent); color: var(--color-white);
-  padding: 0 .14em; margin: 0 -.04em;
-  -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  color: var(--color-accent);
 }
-.p-sub { max-width: 640px; font-size: clamp(18px, 1.6vw, 22px); color: var(--color-muted-light); margin-bottom: 44px; }
+.p-sub { max-width: none; font-size: clamp(18px, 1.6vw, 22px); color: var(--color-muted-light); margin-bottom: 44px; }
 .p-meta { display: flex; flex-wrap: wrap; gap: 10px; }
 .p-tag {
   font-size: 12px; letter-spacing: .06em; text-transform: uppercase;
@@ -164,7 +162,7 @@ ul { list-style: none; }
 /* ── ROLE MARQUEE (same type style as the landing loader, smaller) ── */
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .p-marquee { overflow: hidden; white-space: nowrap; margin: 0 0 8vh; padding: 14px 0; border-top: 1px solid var(--color-border); border-bottom: 1px solid var(--color-border); }
-.pm-track { display: inline-flex; width: max-content; will-change: transform; animation: pmRun 40s linear infinite; }
+.pm-track { display: inline-flex; width: max-content; will-change: transform; animation: pmRun 80s linear infinite; }
 .p-marquee:hover .pm-track { animation-play-state: paused; }
 .pm-seq { display: inline-flex; flex: none; }
 .pm-w {
@@ -174,6 +172,6 @@ ul { list-style: none; }
   color: var(--color-white); padding-right: 0.8em;
 }
 .pm-w.out-line { color: transparent; -webkit-text-stroke: 1px var(--color-white); }
-@keyframes pmRun { from { transform: translateX(0); } to { transform: translateX(-16.6667%); } }
+@keyframes pmRun { from { transform: translateX(0); } to { transform: translateX(-33.3333%); } }
 @media (prefers-reduced-motion: reduce) { .pm-track { animation: none; } }
 .p-hero { padding-bottom: 6vh; }
