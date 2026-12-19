@@ -27,7 +27,6 @@
        CURSOR  (desktop)
        ══════════════════════════════════════════ -->
   <div id="cursor-dot"  aria-hidden="true"></div>
-  <div id="cursor-ring" aria-hidden="true"></div>
 
   <!-- ══════════════════════════════════════════
        LOADER
@@ -52,8 +51,7 @@
     <defs>
       <path id="circlePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
     </defs>
-    <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
-    <circle cx="60" cy="60" r="10" fill="white"/>
+    <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1"/>
     <text fill="white" font-size="10" font-family="Helvetica Neue,sans-serif" letter-spacing="3.5">
       <textPath href="#circlePath">DIANA MAAROF · DIANA MAAROF · </textPath>
     </text>
@@ -407,47 +405,41 @@
        CUSTOM CURSOR  (desktop only)
     ───────────────────────────────────────── */
     const dot  = $('cursor-dot');
-    const ring = $('cursor-ring');
     const svg  = $('scroll-svg');
 
     let mx = window.innerWidth  / 2;
     let my = window.innerHeight / 2;
     let rx = mx, ry = my;
     let svgAngle = 0;
+    let ringScale = 1, ringTarget = 1;
     let cursorRAF;
 
+    // Two-part cursor: a precise dot + a rotating name ring that trails it
     function initCursor() {
       document.addEventListener('mousemove', e => {
         mx = e.clientX; my = e.clientY;
         dot.style.left = mx + 'px';
         dot.style.top  = my + 'px';
-        if (svg) {
-          svg.style.left = (mx - 60) + 'px';
-          svg.style.top  = (my - 60) + 'px';
-        }
       });
 
       function tickCursor() {
-        rx += (mx - rx) * 0.12;
-        ry += (my - ry) * 0.12;
-        ring.style.left = rx + 'px';
-        ring.style.top  = ry + 'px';
+        rx += (mx - rx) * 0.14;
+        ry += (my - ry) * 0.14;
+        ringScale += (ringTarget - ringScale) * 0.15;
         svgAngle += 0.45;
-        if (svg) svg.style.transform = `rotate(${svgAngle}deg)`;
+        if (svg) {
+          svg.style.left = (rx - 60) + 'px';
+          svg.style.top  = (ry - 60) + 'px';
+          svg.style.transform = `rotate(${svgAngle}deg) scale(${ringScale})`;
+        }
         cursorRAF = requestAnimationFrame(tickCursor);
       }
       tickCursor();
 
-      // Expand on interactive elements
+      // Grow on interactive elements
       $$('a, button').forEach(el => {
-        el.addEventListener('mouseenter', () => {
-          dot.classList.add('expanded');
-          ring.classList.add('expanded');
-        });
-        el.addEventListener('mouseleave', () => {
-          dot.classList.remove('expanded');
-          ring.classList.remove('expanded');
-        });
+        el.addEventListener('mouseenter', () => { dot.classList.add('expanded');    ringTarget = 1.35; });
+        el.addEventListener('mouseleave', () => { dot.classList.remove('expanded'); ringTarget = 1; });
       });
     }
 
