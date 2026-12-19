@@ -259,18 +259,20 @@ button {
 .menu-list li {
   overflow: visible;
   clip-path: inset(0 -20% 0 -5%);
+  padding: 0.04em 0 0.22em;
   margin-bottom: var(--space-1);
 }
 .menu-link {
   display: inline-block;
   font-family: var(--font-heading);
   font-size: var(--text-menu);
+  line-height: 1.15;
   font-weight: var(--weight-bold);
   color: var(--color-white);
   text-transform: uppercase;
   line-height: var(--leading-normal);
   letter-spacing: var(--tracking-tight);
-  transform: translateY(110%);
+  transform: translateY(140%);
   transform-origin: left center;
   transition: transform var(--dur-slow) var(--ease-smooth),
               scale 0.45s cubic-bezier(.22, 1, .36, 1);
@@ -493,12 +495,12 @@ button {
 .link-main-port {
   display: block;
   color: var(--color-white);
-  text-transform: uppercase;
   font-family: var(--font-heading);
   font-size: var(--text-hero);
   font-weight: var(--weight-black);
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
+  text-transform: none;
   text-align: center;
   white-space: nowrap;
   pointer-events: all;
@@ -508,7 +510,7 @@ button {
 }
 .link-main-port:hover,
 .link-main-port:focus-visible {
-  transform: scale(1.1);
+  transform: scale(1.16);
 }
 @media (prefers-reduced-motion: reduce) {
   .link-main-port, .aside-link { transition: none; }
@@ -634,7 +636,7 @@ button {
     font-size: clamp(38px, 12vw, 68px);
     font-weight: var(--weight-black);
     color: var(--color-white);
-    text-transform: uppercase;
+    text-transform: none;
     letter-spacing: var(--tracking-tight);
     line-height: var(--leading-tight);
     transition: color var(--dur-fast);
@@ -1048,4 +1050,18 @@ button {
   #projects-aside { display: none !important; }
 
   body { background: #fff; color: #000; }
+}
+
+
+/* Burger stays clickable above the open menu so it closes in the same spot */
+body:has(.menu-overlay.open) .nav-bar { z-index: calc(var(--z-menu) + 1); }
+@media (min-width: 768px) {
+  .menu-parent[aria-expanded="true"] .menu-bar-1,
+  .menu-parent[aria-expanded="true"] .menu-bar-2 { background: var(--color-contact-ink); }
+}
+@media (min-width: 768px) {
+  body:has(.menu-overlay.open) .logo-main { opacity: 0; pointer-events: none; }
+}
+@media (max-width: 767px) {
+  .c-num { left: var(--nav-padding-side); }
 }
