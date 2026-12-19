@@ -16,32 +16,32 @@
 :root {
   color-scheme: light;
 
-  /* ── Core swap ── */
-  --color-bg:           #f5f3ee;   /* paper (was #000) */
-  --color-white:        #0a0a0a;   /* ink   (was #fff) */
+  /* ── Palette (8 values) ───────────────────────────────────
+     paper   #F0EEF5   page background
+     ink     #0A0A0A   text, lines, outlines, dark panels
+     surface #F8F7FC   raised tint (image panel, placeholders)
+     line    #D9D6E3   borders, progress track
+     text-2  #5F5D6B   secondary text
+     accent  #C6C2FA   highlights, progress, callout rule
+     (+ ink / paper at partial opacity for fades)
+  ---------------------------------------------------------- */
+  --color-bg:           #F0EEF5;   /* paper */
+  --color-white:        #0A0A0A;   /* ink — foreground token */
 
-  /* ── Surfaces & lines ── */
-  --color-surface:      #efece5;
-  --color-surface-2:    #e8e5dd;
-  --color-border:       #dcd8cf;
-  --color-white-dim:    rgba(10,10,10,0.15);
-  --color-white-faint:  rgba(10,10,10,0.06);
+  --color-surface-2:    #F8F7FC;
+  --color-border:       #D9D6E3;
+  --progress-track:     #D9D6E3;
 
-  /* ── Secondary text ── */
-  --color-muted:        #6b6860;
-  --color-muted-light:  #55534c;
+  --color-muted:        #5F5D6B;
+  --color-muted-light:  #5F5D6B;
 
-  /* ── Accent (kept — reads well on both) ── */
-  --color-accent:       #d6292a;
-  --color-accent-hover: #b81f20;
+  --color-accent:       #C6C2FA;
+  --color-accent-hover: #C6C2FA;
 
-  /* ── Menu contact panels: light → dark ── */
-  --color-contact-1:    #0d0d0d;
-  --color-contact-2:    #1b1b1b;
-  --color-contact-ink:  #f5f3ee;   /* outlined text on those panels */
-
-  /* ── Progress bar track ── */
-  --progress-track:     #d2cfc6;
+  /* Menu contact panels: dark, text in paper */
+  --color-contact-1:    #0A0A0A;
+  --color-contact-2:    #0A0A0A;
+  --color-contact-ink:  #F0EEF5;
 }
 
 html { background: var(--color-bg); }
@@ -69,7 +69,7 @@ html { background: var(--color-bg); }
 /* ============================================================
    MENU OVERLAY — contact panels are dark in this theme
    ============================================================ */
-.contact-half { border-color: rgba(245,243,238,0.08); }
+.contact-half { border-color: rgba(240,238,245,0.12); }
 .c-icon       { filter: invert(1); opacity: 0.7; }
 .c-num        { color: var(--color-muted-light); }
 .contact-link:hover { color: var(--color-contact-ink); }
@@ -83,8 +83,8 @@ html { background: var(--color-bg); }
   .nav-bar {
     background: linear-gradient(
       to bottom,
-      rgba(245,243,238,0.92) 0%,
-      rgba(245,243,238,0)    100%
+      rgba(240,238,245,0.92) 0%,
+      rgba(240,238,245,0)    100%
     );
   }
   .mobile-footer-btn { border-color: rgba(10,10,10,0.28); }
