@@ -27,6 +27,7 @@
        CURSOR  (desktop)
        ══════════════════════════════════════════ -->
   <div id="cursor-dot"  aria-hidden="true"></div>
+  <div id="cursor-ring" aria-hidden="true"></div>
 
   <!-- ══════════════════════════════════════════
        LOADER
@@ -51,7 +52,8 @@
     <defs>
       <path id="circlePath" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/>
     </defs>
-    <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,0.6)" stroke-width="1"/>
+    <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1"/>
+    <circle cx="60" cy="60" r="10" fill="white"/>
     <text fill="white" font-size="10" font-family="Helvetica Neue,sans-serif" letter-spacing="3.5">
       <textPath href="#circlePath">DIANA MAAROF · DIANA MAAROF · </textPath>
     </text>
@@ -160,7 +162,7 @@
     <div class="scroll-wrapper-p" id="scroll-wrapper-p" aria-hidden="true">
       <div class="project-parent">
         <div class="text-hide-project">
-          <a href="https://joseph-berry-old.webflow.io/the-goonies" class="link-main-port">Muslim<br>Pro</a>
+          <a href="muslim-pro.html" class="link-main-port">Muslim<br>Pro</a>
         </div>
       </div>
       <div class="project-parent">
@@ -245,7 +247,7 @@
 
     <!-- Card 1 -->
     <article class="mobile-project-card reveal-card">
-      <a href="https://joseph-berry-old.webflow.io/the-goonies" class="mobile-card-inner">
+      <a href="muslim-pro.html" class="mobile-card-inner">
         <div class="mobile-card-meta">
           <span class="mobile-card-num">01</span>
           <span class="mobile-card-tag">Brand · Digital</span>
@@ -367,7 +369,7 @@
         Close
       </button>
       <ul class="aside-list" role="list">
-        <li><a href="https://joseph-berry-old.webflow.io/the-goonies"        class="aside-link">Muslim Pro</a></li>
+        <li><a href="muslim-pro.html"        class="aside-link">Muslim Pro</a></li>
         <li><a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="aside-link">Socar</a></li>
         <li><a href="https://joseph-berry-old.webflow.io/statmetrix"         class="aside-link">Examler</a></li>
         <li><a href="https://joseph-berry-old.webflow.io/ryan-nelson"        class="aside-link">MyZurich</a></li>
@@ -405,41 +407,47 @@
        CUSTOM CURSOR  (desktop only)
     ───────────────────────────────────────── */
     const dot  = $('cursor-dot');
+    const ring = $('cursor-ring');
     const svg  = $('scroll-svg');
 
     let mx = window.innerWidth  / 2;
     let my = window.innerHeight / 2;
     let rx = mx, ry = my;
     let svgAngle = 0;
-    let ringScale = 1, ringTarget = 1;
     let cursorRAF;
 
-    // Two-part cursor: a precise dot + a rotating name ring that trails it
     function initCursor() {
       document.addEventListener('mousemove', e => {
         mx = e.clientX; my = e.clientY;
         dot.style.left = mx + 'px';
         dot.style.top  = my + 'px';
+        if (svg) {
+          svg.style.left = (mx - 60) + 'px';
+          svg.style.top  = (my - 60) + 'px';
+        }
       });
 
       function tickCursor() {
-        rx += (mx - rx) * 0.14;
-        ry += (my - ry) * 0.14;
-        ringScale += (ringTarget - ringScale) * 0.15;
+        rx += (mx - rx) * 0.12;
+        ry += (my - ry) * 0.12;
+        ring.style.left = rx + 'px';
+        ring.style.top  = ry + 'px';
         svgAngle += 0.45;
-        if (svg) {
-          svg.style.left = (rx - 60) + 'px';
-          svg.style.top  = (ry - 60) + 'px';
-          svg.style.transform = `rotate(${svgAngle}deg) scale(${ringScale})`;
-        }
+        if (svg) svg.style.transform = `rotate(${svgAngle}deg)`;
         cursorRAF = requestAnimationFrame(tickCursor);
       }
       tickCursor();
 
-      // Grow on interactive elements
+      // Expand on interactive elements
       $$('a, button').forEach(el => {
-        el.addEventListener('mouseenter', () => { dot.classList.add('expanded');    ringTarget = 1.35; });
-        el.addEventListener('mouseleave', () => { dot.classList.remove('expanded'); ringTarget = 1; });
+        el.addEventListener('mouseenter', () => {
+          dot.classList.add('expanded');
+          ring.classList.add('expanded');
+        });
+        el.addEventListener('mouseleave', () => {
+          dot.classList.remove('expanded');
+          ring.classList.remove('expanded');
+        });
       });
     }
 
