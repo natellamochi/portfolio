@@ -57,9 +57,13 @@ html { background: var(--color-bg); }
    the paper background and flips to light over the dark panels.
    ============================================================ */
 #cursor-dot  { background: #fff; }
+#cursor-ring { border-color: rgba(255,255,255,0.55); }
 
-/* Rotating name ring uses the same white + difference blend as the dot,
-   so it needs no theme override. */
+/* Rotating "name" ring — colours are set as SVG attributes in the
+   HTML, so override them here */
+#scroll-svg text            { fill: var(--color-white); }
+#scroll-svg circle:first-of-type { stroke: rgba(10,10,10,0.22); }
+#scroll-svg circle:last-of-type  { fill: var(--color-white); }
 
 
 /* ============================================================

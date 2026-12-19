@@ -62,7 +62,8 @@ button {
 /* ============================================================
    CUSTOM CURSOR  (desktop only)
    ============================================================ */
-#cursor-dot {
+#cursor-dot,
+#cursor-ring {
   position: fixed;
   pointer-events: none;
   z-index: var(--z-cursor);
@@ -77,10 +78,17 @@ button {
   background: var(--color-white);
   transition: width var(--dur-fast), height var(--dur-fast);
 }
+#cursor-ring {
+  width: var(--cursor-ring);
+  height: var(--cursor-ring);
+  border: 1px solid rgba(255,255,255,0.35);
+  transition: width var(--dur-mid), height var(--dur-mid);
+}
 #cursor-dot.expanded  { width: var(--cursor-dot-hover);  height: var(--cursor-dot-hover);  }
+#cursor-ring.expanded { width: var(--cursor-ring-hover); height: var(--cursor-ring-hover); }
 
 @media (max-width: 767px) {
-  #cursor-dot { display: none; }
+  #cursor-dot, #cursor-ring { display: none; }
 }
 
 
@@ -92,9 +100,8 @@ button {
   width: var(--scroll-svg-size);
   height: var(--scroll-svg-size);
   pointer-events: none;
-  z-index: calc(var(--z-cursor) - 1);
+  z-index: var(--z-content);
   top: 0; left: 0;
-  mix-blend-mode: difference;
   will-change: transform;
   transition: opacity var(--dur-mid);
 }
@@ -1034,7 +1041,7 @@ button {
    ============================================================ */
 @media print {
   .loader-parent,
-  #cursor-dot,
+  #cursor-dot, #cursor-ring,
   #scroll-svg,
   .bg-text-parent,
   .scroll-indicator,

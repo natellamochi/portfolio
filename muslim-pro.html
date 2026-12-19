@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muslim Pro — Redesigning the Home Screen · Diana Maarof</title>
+  <meta name="description" content="Redesigning the heart of Muslim Pro for 20 million users — a case study by Diana Maarof.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YX63QEHB4L"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YX63QEHB4L');
+  </script>
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="theme-light.css">
+  <link rel="stylesheet" href="project.css">
+  <meta name="theme-color" content="#f5f3ee">
+</head>
+<body>
+
+<nav class="p-nav" aria-label="Main navigation">
+  <a href="index.html">Diana Maarof<span class="logo-sm">®</span></a>
+  <a href="index.html" class="p-back">← All projects</a>
+</nav>
+
+<header class="p-hero">
+  <p class="p-eyebrow">Muslim Pro · 2025</p>
+  <h1 class="p-title">Redesigning the <em>heart of Muslim Pro</em> for 20 million users</h1>
+  <p class="p-sub">When a super-app outgrows its shell — balancing business ambition with the quiet needs of a deeply faithful user base.</p>
+  <div class="p-meta">
+    <span class="p-tag is-key">Lead Designer</span>
+    <span class="p-tag">UX Strategy</span>
+    <span class="p-tag">User Research</span>
+    <span class="p-tag">Cross-functional Facilitation</span>
+    <span class="p-tag">Feb – Jun 2025</span>
+  </div>
+</header>
+
+<div class="p-wide">
+  <div class="p-figure"><strong>Hero image</strong>Redesigned home screen</div>
+</div>
+
+<main>
+<!-- OVERVIEW -->
+<section class="p-section">
+  <div class="p-label"><span>01</span>Overview</div>
+  <div class="p-body">
+    <h2>Muslim Pro had grown — its home screen hadn't</h2>
+    <p>Muslim Pro is one of the world's most-used Islamic apps, serving over 20 million daily active users at its peak during Ramadan — and around 9 million outside of it. The app covers prayer times, Quran, Qibla direction, and a growing suite of AI-generated content. Over time, the product expanded significantly: new features were introduced, Qalbox — a dedicated Muslim entertainment platform — was integrated as a promoted vertical, and a new brand design system was established.</p>
+    <p>As Muslim Pro grew from a simple prayer companion into a feature-rich super-app, its home screen had become cluttered with fragmented UI patterns that no longer reflected the new design system — leaving core features, new capabilities, and promotional content competing for the same first 10 seconds of attention.</p>
+    <div class="p-callout">
+      <p><strong>The challenge:</strong> Reconcile competing priorities on a single, high-traffic surface — updating the design system, establishing a clearer information hierarchy, and integrating Qalbox promotion — while preserving the usability and satisfaction of users who open the app multiple times daily.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="p-section">
+  <div class="p-label"><span>02</span>Problem &amp; Discovery</div>
+  <div class="p-body">
+    <h2>Identifying the problem</h2>
+    <p>Before any design work began, the priority was alignment — ensuring the problem was understood the same way across functions, and that every team had a stake in defining it.</p>
+
+    <h3>Validating user sentiment through App Store reviews and usage analytics</h3>
+    <p>I started by reviewing user feedback across the Google Play Store and App Store to establish existing sentiment independent of internal assumptions. Across ratings from 1 to 5 stars, a consistent picture emerged from the 20 latest reviews:</p>
+    <ul class="p-list">
+      <li><span><strong>Core features are irreplaceable.</strong> Prayer times, Quran, duas, and Qibla are what users rely on daily and value most. These needed to be immediately accessible, with no friction.</span></li>
+      <li><span><strong>Ads as a friction point.</strong> Ads were a consistent complaint across free-tier users, reinforcing the sensitivity around anything that reads as promotional on a screen users open for spiritual practice.</span></li>
+    </ul>
+    <p>Despite areas of friction, many users expressed strong loyalty and affection for the app — the frustration came precisely because their expectations were high. This gave us a user-grounded foundation for prioritisation decisions before any internal debate began.</p>
+
+    <h3>Aligning the team with a sailboat exercise</h3>
+    <p>We held a sailboat exercise as part of our design workshop to build shared problem understanding and ownership across stakeholders from Marketing, Engineering, and Product.</p>
+    <div class="p-callout">
+      <p>The sailboat exercise frames a product challenge as a boat at sea: the <strong>wind</strong> represents what's propelling the product forward, the <strong>anchors</strong> are what's slowing it down. Running this collaboratively gives every function a voice in defining the problem, which builds shared investment in the solution.</p>
+    </div>
+    <p>What emerged from the review analysis and the sailboat session was a clear map of the competing demands on a single, high-traffic surface. Alongside this, the home screen carried significant design debt — outdated UI patterns, inconsistent component usage, and a layout that hadn't been rethought holistically since the app's earlier, simpler days — all of which needed to be addressed within the same project scope.</p>
+
+    <div class="p-split">
+      <div class="p-card">
+        <p class="p-card-label">User needs</p>
+        <p>Fast, uninterrupted access to prayer times, Quran, and Qibla. A calm, focused experience suited to high-frequency, habitual use — often multiple times a day.</p>
+      </div>
+      <div class="p-card">
+        <p class="p-card-label">Business needs</p>
+        <p>Visible promotion of Qalbox to drive cross-app engagement. Surface newer features with low discoverability. Maintain revenue-generating placements without disrupting retention.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="p-section">
+  <div class="p-label"><span>03</span>My Process</div>
+  <div class="p-body">
+    <h2>From competing opinions to shared direction</h2>
+    <p>With the problem defined and the team aligned, the design process could move forward with a shared set of constraints. My approach centred on structured collaboration before any pixels were placed.</p>
+
+    <div class="p-steps">
+      <div class="p-step"><div>
+        <h3>Research &amp; Alignment</h3>
+        <p>User review analysis and the sailboat exercise established a shared problem definition across functions. From here, I facilitated a series of cross-functional workshops with Product, Engineering, Marketing, and Design — structured around user context first, feature decisions second. The most productive tension was around Qalbox: what the workshops surfaced was that it wasn't a design problem, it was a framing problem. Positioned well, Qalbox could feel like an extension of the Muslim Pro experience rather than an ad within it.</p>
+        <div class="p-figure"><strong>Workshop session</strong>Cross-functional alignment — PM, Engineering, Marketing, Design</div>
+      </div></div>
+      <div class="p-step"><div>
+        <h3>Design Exploration</h3>
+        <p>With workshop outputs as constraints, I led the design team through exploration. We worked across multiple layout concepts, applying the new design system throughout — testing how components held up in the context of a dense, high-utility screen. Explorations were shared internally for design critique before any user exposure.</p>
+      </div></div>
+      <div class="p-step"><div>
+        <h3>User Testing &amp; Interviews</h3>
+        <p>We tested mid-fidelity prototypes with 5 Muslim Pro users in moderated sessions that combined usability tasks with qualitative interviews. This let us evaluate both navigation and comprehension (usability), and underlying mental models and emotional responses (interviews).</p>
+      </div></div>
+      <div class="p-step"><div>
+        <h3>Final Design &amp; Handoff</h3>
+        <p>Insights from research directly shaped the final designs. I delivered high-fidelity screens fully aligned with the new design system, documented for engineering handoff.</p>
+      </div></div>
+      <div class="p-step"><div>
+        <h3>Evaluation</h3>
+        <p>The designs were handed off for phased development. Not everything made it to production within my involvement — phased delivery means design decisions get re-evaluated under real engineering and timeline constraints, and tradeoffs happen. What I'd do differently is build closer checkpoints with engineering earlier in the process, so those tradeoffs happen in dialogue rather than after handoff.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section class="p-section">
+  <div class="p-label"><span>04</span>User Research</div>
+  <div class="p-body">
+    <h2>What users told us vs. what we expected to hear</h2>
+    <p>We tested with 5 Muslim Pro users in sessions that combined prototype walkthroughs with open-ended interviews about their relationship with the app and their daily usage patterns.</p>
+    <p>The most significant finding cut against some of our internal assumptions:</p>
+    <div class="p-callout">
+      <p><strong>Key insight:</strong> Users consistently wanted less promotional content, and more immediate access to their core features — particularly prayer times and Quran. For many, opening the home screen was a habitual, high-frequency act tied directly to prayer. Anything that added friction to that moment was felt acutely.</p>
+    </div>
+    <p>Additional themes from the sessions:</p>
+    <ul class="p-list">
+      <li><span>Users had low awareness of Qalbox, but when shown it in context, many expressed genuine openness — the resistance wasn't to Qalbox itself, but to feeling interrupted by it</span></li>
+      <li><span>Navigation patterns were inconsistent — several users had developed workarounds to access features they used daily, suggesting the IA wasn't serving habitual use</span></li>
+      <li><span>The visual density of the existing screen read as "busy" and made it harder to orient quickly, especially for users who open the app close to prayer time</span></li>
+      <li><span>Trust in the app was high — users were forgiving, but also clear that changes to the home screen would be noticed and felt</span></li>
+    </ul>
+    <div class="p-figure"><strong>User interview sessions</strong>5 moderated sessions combining usability testing with qualitative interviews</div>
+  </div>
+</section>
+
+<!-- DESIGN DECISIONS -->
+<section class="p-section">
+  <div class="p-label"><span>05</span>Design Decisions</div>
+  <div class="p-body">
+    <h2>What research changed, and what it confirmed</h2>
+    <p>The user research validated our instinct to lead with core utility and pushed us to be more disciplined about promotional placement. Key decisions in the final designs:</p>
+    <h3>Utility first, always</h3>
+    <p>Prayer times and Quran access were elevated to prime visual real estate at the top of the screen. These are the features users open the app for — they should require zero searching.</p>
+    <h3>Qalbox as content, not advertising</h3>
+    <p>Rather than banner-style promotion, Qalbox was integrated as a content module — framed around what's available to watch, not as a call to download another app. This addressed marketing's visibility needs while making the entry point feel like part of the Muslim Pro experience.</p>
+    <h3>Design system applied throughout</h3>
+    <p>Every component on the home screen was rebuilt against the updated design system — bringing visual consistency, improving accessibility, and making future updates faster to execute.</p>
+    <h3>Reduced visual noise</h3>
+    <p>We significantly reduced the number of competing elements on screen at any one time, creating a calmer visual hierarchy. Less content, better prioritised, made the screen easier to scan and faster to act on.</p>
+    <div class="p-figure"><strong>Final design screens</strong>High-fidelity home screen — before / after</div>
+  </div>
+</section>
+
+<!-- OUTCOMES -->
+<section class="p-section">
+  <div class="p-label"><span>06</span>Outcomes</div>
+  <div class="p-body">
+    <h2>Shipped. Validated. Adopted.</h2>
+    <p>The redesigned home screen was delivered on schedule, with strong stakeholder alignment across all four functions — a direct result of the workshop process embedding shared ownership from the start.</p>
+    <div class="p-outcomes">
+      <div class="p-outcome"><div class="p-o-mark">✓&#xFE0E;</div><h3>On-time delivery</h3><p>Shipped within the Feb–Jun 2025 timeline with full stakeholder sign-off</p></div>
+      <div class="p-outcome"><div class="p-o-mark">↑&#xFE0E;</div><h3>User satisfaction</h3><p>Improved satisfaction scores post-launch, reflecting the cleaner, more focused experience</p></div>
+      <div class="p-outcome"><div class="p-o-mark">▶&#xFE0E;</div><h3>Qalbox engagement</h3><p>Increased Qalbox engagement and conversions from the redesigned home screen placement</p></div>
+    </div>
+    <p>Notably, the two business goals — Qalbox promotion and user satisfaction — moved in the same direction. The approach of integrating Qalbox as content rather than advertising meant users didn't experience it as an intrusion, which is what made increased engagement possible.</p>
+  </div>
+</section>
+
+<!-- REFLECTION -->
+<section class="p-section">
+  <div class="p-label"><span>07</span>Reflection</div>
+  <div class="p-body">
+    <h2>What I'd carry forward</h2>
+    <div class="p-reflection">
+      <h3>Workshops are a design deliverable</h3>
+      <p>The most valuable thing I produced on this project wasn't a screen — it was a room of aligned stakeholders who understood the user's context before they stated their requirements. That alignment made every subsequent decision faster and better defended.</p>
+    </div>
+    <p>The tension between business and user needs on this project was real, but it wasn't irresolvable. The mistake would have been to treat them as a zero-sum trade-off. The insight that unlocked the solution was reframing Qalbox from a promotion to a content experience — and that reframe only happened because we had the research to show what users were actually responding to.</p>
+    <p>Working within a new design system mid-project also sharpened my appreciation for systematic design: decisions that might have taken hours of debate were faster to resolve when we could anchor them to shared tokens and components. It's infrastructure that pays for itself.</p>
+  </div>
+</section>
+</main>
+
+<footer class="p-footer">
+  <div>
+    <small>Next</small>
+    <a href="index.html" class="p-next">All projects</a>
+  </div>
+  <p class="p-copy">© Diana Maarof — Kuala Lumpur, MY</p>
+</footer>
+
+</body>
+</html>

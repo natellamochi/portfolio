@@ -104,7 +104,9 @@
 
   /* ── CURSOR (desktop) ── */
   --cursor-dot:        14px;
+  --cursor-ring:       42px;
   --cursor-dot-hover:  20px;
+  --cursor-ring-hover: 60px;
 
   /* ── PROGRESS BAR ── */
   --progress-w:     70px;
