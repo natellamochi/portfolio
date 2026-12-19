@@ -44,7 +44,7 @@ ul { list-style: none; }
 }
 .p-title em {
   font-style: italic; font-weight: 700;
-  color: var(--color-accent);
+  color: var(--color-accent-strong);
 }
 .p-sub { max-width: none; font-size: clamp(18px, 1.6vw, 22px); color: var(--color-muted-light); margin-bottom: 44px; }
 .p-meta { display: flex; flex-wrap: wrap; gap: 10px; }
@@ -91,20 +91,20 @@ ul { list-style: none; }
 }
 .p-body h3 { font-size: 1em; font-weight: 700; letter-spacing: .01em; margin: 40px 0 10px; }
 .p-body p { color: var(--color-muted-light); margin-bottom: 20px; }
-.p-body p strong { color: var(--color-white); font-weight: 600; }
+.p-body p strong, .p-card p strong { color: var(--color-white); font-weight: 600; }
 .p-body p:last-child { margin-bottom: 0; }
 
 .p-callout {
   border-left: 3px solid var(--color-accent);
   padding: 8px 0 8px 28px; margin: 40px 0;
 }
-.p-callout p { color: var(--color-white); margin: 0; font-size: 20px; line-height: 1.55; }
+.p-callout p { margin: 0; }
 
 .p-list { margin: 28px 0; display: flex; flex-direction: column; gap: 0; }
 .p-list li {
   display: flex; gap: 18px; padding: 18px 0;
   border-top: 1px solid var(--color-border);
-  color: var(--color-muted-light); font-size: 1em; line-height: 1.6;
+  color: var(--color-muted-light); font-size: 1em; line-height: inherit;
 }
 .p-list li:last-child { border-bottom: 1px solid var(--color-border); }
 .p-list li::before { content: '\2197\FE0E'; color: var(--color-white); flex-shrink: 0; }
@@ -113,7 +113,7 @@ ul { list-style: none; }
 .p-split { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin: 40px 0; }
 .p-card { border: 1px solid var(--color-border); border-radius: 12px; padding: 28px; }
 .p-card .p-card-label { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 14px; color: var(--color-white); }
-.p-card p { font-size: 15px; margin: 0; }
+.p-card p { font-size: 1em; margin: 0; }
 
 .p-steps { margin: 36px 0; counter-reset: step; }
 .p-step { display: grid; grid-template-columns: 56px 1fr; gap: 20px; padding: 28px 0; border-top: 1px solid var(--color-border); }
@@ -175,3 +175,15 @@ ul { list-style: none; }
 @keyframes pmRun { from { transform: translateX(0); } to { transform: translateX(-33.3333%); } }
 @media (prefers-reduced-motion: reduce) { .pm-track { animation: none; } }
 .p-hero { padding-bottom: 6vh; }
+
+/* ── PAGE ENTER: case study rises from the bottom (set by an inline
+      script in <head> when arriving from the home page) ── */
+@keyframes ptUp   { from { transform: translateY(85vh); } to { transform: none; } }
+@keyframes ptFade { from { opacity: 0; } to { opacity: 1; } }
+html.pt-enter .p-hero    { animation: ptUp 1s cubic-bezier(.22,1,.36,1) .05s both; }
+html.pt-enter .p-marquee { animation: ptUp 1s cubic-bezier(.22,1,.36,1) .14s both; }
+html.pt-enter .p-wide    { animation: ptUp 1s cubic-bezier(.22,1,.36,1) .22s both; }
+html.pt-enter .p-nav     { animation: ptFade .8s ease .45s both; }
+@media (prefers-reduced-motion: reduce) {
+  html.pt-enter .p-hero, html.pt-enter .p-marquee, html.pt-enter .p-wide, html.pt-enter .p-nav { animation: none; }
+}

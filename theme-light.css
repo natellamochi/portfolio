@@ -23,6 +23,7 @@
      line    #D9D6E3   borders, progress track
      text-2  #5F5D6B   secondary text
      accent  #C6C2FA   highlights, progress, callout rule
+     accent-strong #867EFE  accent when used as text
      (+ ink / paper at partial opacity for fades)
   ---------------------------------------------------------- */
   --color-bg:           #F0EEF5;   /* paper */
@@ -37,6 +38,7 @@
 
   --color-accent:       #C6C2FA;
   --color-accent-hover: #C6C2FA;
+  --color-accent-strong: #867EFE;  /* accent used as text (heading highlight) */
 
   /* Menu contact panels: dark, text in paper */
   --color-contact-1:    #0A0A0A;
