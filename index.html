@@ -18,6 +18,8 @@
 
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme-light.css">
+  <meta name="theme-color" content="#f5f3ee">
 </head>
 <body>
 
@@ -31,10 +33,9 @@
        LOADER
        ══════════════════════════════════════════ -->
   <div class="loader-parent" id="loader" aria-hidden="true">
-    <div class="over-lay-block"></div>
-    <p class="lt-1 loader-text">UX Advocate <span class="out-line">Product Designer</span> Kuala Lumpur UX Advocate <span class="out-line">Product Designer</span> Kuala Lumpur</p>
-    <p class="lt-2 loader-text">Growth <span class="out-line">design</span> Interactive <span class="out-line">storyteller </span>Growth <span class="out-line">design </span>Interactive <span class="out-line">storyteller</span></p>
-    <p class="lt-3 loader-text">Brand<span class="out-line"> Design </span>System<span class="out-line"> UX/UI </span>Brand<span class="out-line"> Design </span>System<span class="out-line"> UX/UI </span>Brand<span class="out-line"> Design </span>System<span class="out-line"> UX/UI</span></p>
+    <div class="loader-row " style="--loop:11s"><div class="loader-track"><span class="loader-seq"><span class="lw">UX Advocate</span><span class="lw out-line">Product Designer</span><span class="lw">KL-based</span></span><span class="loader-seq"><span class="lw">UX Advocate</span><span class="lw out-line">Product Designer</span><span class="lw">KL-based</span></span><span class="loader-seq"><span class="lw">UX Advocate</span><span class="lw out-line">Product Designer</span><span class="lw">KL-based</span></span><span class="loader-seq"><span class="lw">UX Advocate</span><span class="lw out-line">Product Designer</span><span class="lw">KL-based</span></span><span class="loader-seq"><span class="lw">UX Advocate</span><span class="lw out-line">Product Designer</span><span class="lw">KL-based</span></span><span class="loader-seq"><span class="lw">UX Advocate</span><span class="lw out-line">Product Designer</span><span class="lw">KL-based</span></span></div></div>
+    <div class="loader-row rev" style="--loop:13s"><div class="loader-track"><span class="loader-seq"><span class="lw">Growth</span><span class="lw out-line">design</span><span class="lw">Interactive</span><span class="lw out-line">storyteller</span></span><span class="loader-seq"><span class="lw">Growth</span><span class="lw out-line">design</span><span class="lw">Interactive</span><span class="lw out-line">storyteller</span></span><span class="loader-seq"><span class="lw">Growth</span><span class="lw out-line">design</span><span class="lw">Interactive</span><span class="lw out-line">storyteller</span></span><span class="loader-seq"><span class="lw">Growth</span><span class="lw out-line">design</span><span class="lw">Interactive</span><span class="lw out-line">storyteller</span></span><span class="loader-seq"><span class="lw">Growth</span><span class="lw out-line">design</span><span class="lw">Interactive</span><span class="lw out-line">storyteller</span></span><span class="loader-seq"><span class="lw">Growth</span><span class="lw out-line">design</span><span class="lw">Interactive</span><span class="lw out-line">storyteller</span></span></div></div>
+    <div class="loader-row " style="--loop:12s"><div class="loader-track"><span class="loader-seq"><span class="lw">Brand</span><span class="lw out-line">Design</span><span class="lw">System</span><span class="lw out-line">UX/UI</span></span><span class="loader-seq"><span class="lw">Brand</span><span class="lw out-line">Design</span><span class="lw">System</span><span class="lw out-line">UX/UI</span></span><span class="loader-seq"><span class="lw">Brand</span><span class="lw out-line">Design</span><span class="lw">System</span><span class="lw out-line">UX/UI</span></span><span class="loader-seq"><span class="lw">Brand</span><span class="lw out-line">Design</span><span class="lw">System</span><span class="lw out-line">UX/UI</span></span><span class="loader-seq"><span class="lw">Brand</span><span class="lw out-line">Design</span><span class="lw">System</span><span class="lw out-line">UX/UI</span></span><span class="loader-seq"><span class="lw">Brand</span><span class="lw out-line">Design</span><span class="lw">System</span><span class="lw out-line">UX/UI</span></span></div></div>
   </div>
 
   <!-- ══════════════════════════════════════════
@@ -82,8 +83,8 @@
       <div class="menu-footer">
         <p class="sm-menu-txt">Stay in touch</p>
         <div class="s-links">
-          <a href="https://www.linkedin.com/in/diana-maarof"        target="_blank" rel="noopener" class="s-link">LinkedIn</a> —
-          <a href="https://www.instagram.com/diana.maarof/"          target="_blank" rel="noopener" class="s-link">Instagram</a> —
+          <a href="https://www.linkedin.com/in/dianamaarof/"        target="_blank" rel="noopener" class="s-link">LinkedIn</a> —
+          <a href="https://www.instagram.com/dianamaarof/"          target="_blank" rel="noopener" class="s-link">Instagram</a> —
           <a href="https://dribbble.com/dianamaarof"                 target="_blank" rel="noopener" class="s-link">Dribbble</a>
         </div>
       </div>
@@ -201,10 +202,10 @@
       <div class="marquee-track">
         <span class="marquee-text">UX Advocate</span>
         <span class="marquee-text is-outline">Product Designer</span>
-        <span class="marquee-text">Kuala Lumpur</span>
+        <span class="marquee-text">KL-based</span>
         <span class="marquee-text">UX Advocate</span>
         <span class="marquee-text is-outline">Product Designer</span>
-        <span class="marquee-text">Kuala Lumpur</span>
+        <span class="marquee-text">KL-based</span>
       </div>
     </div>
     <div class="marquee-row">
@@ -395,11 +396,12 @@
        LOADER
     ───────────────────────────────────────── */
     const loader = $('loader');
-    window.addEventListener('load', () => {
-      setTimeout(() => loader.classList.add('hide'), 1600);
-    });
-    // Fallback if load fires late
-    setTimeout(() => loader.classList.add('hide'), 3000);
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Fixed duration from script start (does not wait on images): marquee runs, then slides away.
+    setTimeout(() => {
+      loader.classList.add('hide');
+      setTimeout(() => loader.remove(), 1100);
+    }, reduceMotion ? 400 : 3400);
 
     /* ─────────────────────────────────────────
        CUSTOM CURSOR  (desktop only)
