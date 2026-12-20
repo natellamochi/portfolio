@@ -197,3 +197,9 @@ html.pt-enter .p-nav     { animation: ptFade .8s ease .45s both; }
 @media (prefers-reduced-motion: reduce) {
   html.pt-enter .p-hero, html.pt-enter .p-marquee, html.pt-enter .p-wide, html.pt-enter .p-nav { animation: none; }
 }
+
+/* Mobile: one marquee size across the site (matches the home page marquee) */
+@media (max-width: 767px) {
+  .pm-w { font-size: clamp(22px, 7vw, 36px); line-height: 1; padding: 0 20px; }
+  .p-marquee { padding: 0; }
+}

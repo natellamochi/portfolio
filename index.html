@@ -7,7 +7,16 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
-  <script>try{if(sessionStorage.getItem("seenIntro")){document.documentElement.classList.add("no-loader");}else{sessionStorage.setItem("seenIntro","1");}}catch(e){}</script>
+  <script>
+    /* Intro plays on first arrival and on every refresh.
+       It is skipped when the visitor comes back from another page of this site. */
+    try {
+      var nav = performance.getEntriesByType('navigation')[0];
+      var type = nav ? nav.type : 'navigate';
+      var internal = document.referrer && new URL(document.referrer).origin === location.origin;
+      if (type !== 'reload' && (type === 'back_forward' || internal)) document.documentElement.classList.add('no-loader');
+    } catch (e) {}
+  </script>
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YX63QEHB4L"></script>
   <script>
@@ -442,13 +451,11 @@
         scrollIndic.classList.toggle('hidden', scrollTop > 60);
       }
 
-      // Swap active image slide
-      const idx = Math.min(NUM_PANELS - 1, Math.floor(progress * NUM_PANELS + 0.18));
-      if (idx !== currentSlide) {
-        slides[currentSlide].classList.remove('active');
-        slides[idx].classList.add('active');
-        currentSlide = idx;
-      }
+      // Each project image fades with scroll distance from its own title
+      const pos = progress * (NUM_PANELS - 1);
+      slides.forEach((s, i) => {
+        s.style.opacity = Math.max(0, 1 - Math.abs(pos - i) * 1.7).toFixed(3);
+      });
     }
 
     window.addEventListener('scroll', onScroll, { passive: true });

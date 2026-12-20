@@ -101,6 +101,7 @@
   --img-panel-h:    500px;
   --img-float-w:    650px;
   --img-margin-top: -140px;
+  --img-scale:      2.5;   /* project mock-up size multiplier (desktop) */
 
   /* ── CURSOR (desktop) ── */
   --cursor-dot:        14px;
@@ -124,6 +125,7 @@
     --nav-h:            68px;
     --img-float-w:      480px;
     --img-margin-top:  -100px;
+    --img-scale:        1.6;
     --text-bg:          200px;
   }
 }

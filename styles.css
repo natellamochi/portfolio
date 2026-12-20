@@ -358,7 +358,7 @@ html.no-loader .loader-parent { display: none; }
   display: flex;
   justify-content: center;
   align-items: center;
-  transition: opacity 0.55s var(--ease-out);
+  transition: opacity 0.2s linear;
 }
 .image-slide.active { opacity: 1; }
 
@@ -368,6 +368,8 @@ html.no-loader .loader-parent { display: none; }
   height: 100%;
   margin-top: var(--img-margin-top);
   padding: 9px;
+  transform: scale(var(--img-scale));
+  transform-origin: center;
 }
 .float-img,
 .float-img-1 {
