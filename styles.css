@@ -1,5 +1,5 @@
 /* ============================================================
-   JOSEPH BERRY — STYLES
+   DIANA MAAROF — STYLES
    Requires tokens.css loaded first
    ============================================================ */
 
@@ -482,7 +482,7 @@ html.no-loader .loader-parent { display: none; }
 
 /* On mobile hide desktop scroll, show nothing (mobile-projects takes over) */
 @media (max-width: 767px) {
-  #scroll-height-trigger { height: auto; }
+  #scroll-height-trigger { height: auto !important; }
   .scroll-wrapper-p { display: none; }
 }
 
