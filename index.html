@@ -110,7 +110,7 @@
           </div>
         </div>
 
-        <div class="image-slide" id="slide-1">
+        <div class="image-slide" id="slide-1" hidden data-wip="socar">
           <div class="img-child-1">
             <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291c166f62a8fd978ee8_port-2.2-min.png" alt="" class="float-img"   loading="lazy">
             <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ceaeaab308d516fad_port-2-min.png"   alt="" class="float-img-1" loading="lazy">
@@ -131,7 +131,7 @@
           </div>
         </div>
 
-        <div class="image-slide" id="slide-4">
+        <div class="image-slide" id="slide-4" hidden data-wip="hondatouch">
           <div class="img-child-1">
             <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291de7a0b3d1c3f41a9c_prot-5.5-min.png" alt="" class="float-img"   loading="lazy">
             <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ca491dd7e8f3ce035_port-5-min.png"   alt="" class="float-img-1" loading="lazy">
@@ -160,7 +160,7 @@
           <a href="muslim-pro.html" class="link-main-port">Muslim<br>Pro</a>
         </div>
       </div>
-      <div class="project-parent">
+      <div class="project-parent" hidden data-wip="socar">
         <div class="text-hide-project">
           <a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="link-main-port">Socar</a>
         </div>
@@ -175,7 +175,7 @@
           <a href="https://joseph-berry-old.webflow.io/ryan-nelson" class="link-main-port">MyZurich</a>
         </div>
       </div>
-      <div class="project-parent">
+      <div class="project-parent" hidden data-wip="hondatouch">
         <div class="text-hide-project">
           <a href="https://joseph-berry-old.webflow.io/iconic-interiors" class="link-main-port">Honda<br>Touch</a>
         </div>
@@ -259,7 +259,7 @@
     </article>
 
     <!-- Card 2 -->
-    <article class="mobile-project-card reveal-card">
+    <article class="mobile-project-card reveal-card" hidden data-wip="socar">
       <a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="mobile-card-inner">
         <div class="mobile-card-meta">
           <span class="mobile-card-num">02</span>
@@ -313,7 +313,7 @@
     </article>
 
     <!-- Card 5 -->
-    <article class="mobile-project-card reveal-card">
+    <article class="mobile-project-card reveal-card" hidden data-wip="hondatouch">
       <a href="https://joseph-berry-old.webflow.io/iconic-interiors" class="mobile-card-inner">
         <div class="mobile-card-meta">
           <span class="mobile-card-num">05</span>
@@ -365,10 +365,10 @@
       </button>
       <ul class="aside-list" role="list">
         <li><a href="muslim-pro.html"        class="aside-link">Muslim Pro</a></li>
-        <li><a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="aside-link">Socar</a></li>
+        <li hidden data-wip="socar"><a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="aside-link">Socar</a></li>
         <li><a href="https://joseph-berry-old.webflow.io/statmetrix"         class="aside-link">Examler</a></li>
         <li><a href="https://joseph-berry-old.webflow.io/ryan-nelson"        class="aside-link">MyZurich</a></li>
-        <li><a href="https://joseph-berry-old.webflow.io/iconic-interiors"   class="aside-link">HondaTouch</a></li>
+        <li hidden data-wip="hondatouch"><a href="https://joseph-berry-old.webflow.io/iconic-interiors"   class="aside-link">HondaTouch</a></li>
       </ul>
     </div>
   </aside>
@@ -426,8 +426,15 @@
     const spLg         = $('sp-lg-text');
     const progressBar  = $('progress-bar');
     const scrollIndic  = $('scroll-indicator');
-    const slides       = $$('.image-slide');
-    const NUM_PANELS   = 5;
+    /* Projects marked [hidden data-wip] stay in the markup but are not shown.
+       To bring one back, delete its hidden + data-wip attributes (in all 4 places). */
+    const slides       = $$('.image-slide:not([hidden])');
+    const NUM_PANELS   = $$('.project-parent:not([hidden])').length;
+    wrapper.style.width = (NUM_PANELS * 100) + 'vw';
+    trigger.style.height = ((NUM_PANELS + 1) * 100) + 'vh';
+    const counterEnd = document.querySelector('.num-sm._2');
+    if (counterEnd) counterEnd.textContent = String(NUM_PANELS).padStart(2, '0');
+    $$('.mobile-project-card:not([hidden]) .mobile-card-num').forEach((n, i) => { n.textContent = String(i + 1).padStart(2, '0'); });
     let   currentSlide = 0;
 
     function onScroll() {

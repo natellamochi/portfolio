@@ -366,8 +366,8 @@ html.no-loader .loader-parent { display: none; }
   position: relative;
   width: var(--img-float-w);
   height: 100%;
-  margin-top: var(--img-margin-top);
-  padding: 9px;
+  margin-top: 0;
+  padding: 0;
   transform: scale(var(--img-scale));
   transform-origin: center;
 }
@@ -376,6 +376,10 @@ html.no-loader .loader-parent { display: none; }
   width: var(--img-float-w);
   display: block;
   position: absolute;
+  /* centre on the panel regardless of image proportions; the inline
+     transform used for the mouse parallax stays independent of `translate` */
+  top: 50%; left: 50%;
+  translate: -50% -50%;
   will-change: transform;
   transition: transform 0.08s linear;
 }
@@ -416,10 +420,12 @@ html.no-loader .loader-parent { display: none; }
    DESKTOP — HORIZONTAL SCROLL
    ============================================================ */
 
+[hidden] { display: none !important; }
+
 /* Creates the scrollable height for JS to read */
 #scroll-height-trigger {
   position: relative;
-  height: 600vh;
+  height: 400vh;   /* (panels + 1) × 100vh — set by JS from the visible project count */
   width: 100%;
 }
 
@@ -429,7 +435,7 @@ html.no-loader .loader-parent { display: none; }
   top: 0; bottom: 0; left: 0;
   z-index: var(--z-scroll);
   display: flex;
-  width: 500vw;
+  width: 300vw;
   will-change: transform;
   pointer-events: none;
 }
