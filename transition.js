@@ -17,7 +17,7 @@
     /* ── leaving the home page ── */
     'html.pt-leaving .content-parent-1{translate:0 -120vh;transition:translate .9s ' + EASE + ' .06s}',
     'html.pt-leaving .scroll-wrapper-p{translate:0 -110vh;transition:translate .85s ' + EASE + '}',
-    'html.pt-leaving .nav-bar,html.pt-leaving .bg-text-parent,html.pt-leaving .scroll-bar-parent-1,',
+    'html.pt-leaving .nav-bar,html.pt-leaving .menu-overlay,html.pt-leaving .bg-text-parent,html.pt-leaving .scroll-bar-parent-1,',
     'html.pt-leaving .footer-parent,html.pt-leaving #projects-aside,html.pt-leaving .mobile-hero,',
     'html.pt-leaving .mobile-projects-header,html.pt-leaving .mobile-project-card:not(.pt-mover),',
     'html.pt-leaving .mobile-footer{opacity:0!important;transition:opacity .5s ease}',

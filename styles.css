@@ -477,10 +477,10 @@ html.no-loader .loader-parent { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   .link-main-port, .aside-link { transition: none; }
-  .link-main-port:hover, .link-main-port:focus-visible, .aside-link:hover { transform: none; }
+  .link-main-port:hover, .link-main-port:focus-visible { transform: none; }
+  .aside-link:hover { scale: 1; }
 }
 
-/* On mobile hide desktop scroll, show nothing (mobile-projects takes over) */
 @media (max-width: 767px) {
   #scroll-height-trigger { height: auto !important; }
   .scroll-wrapper-p { display: none; }
@@ -719,7 +719,7 @@ html.no-loader .loader-parent { display: none; }
   background: var(--color-bg);
   display: flex;
   align-items: center;
-  justify-content: flex-end;
+  justify-content: flex-start;
   transform: translateY(100%);
   transition: transform var(--dur-slow) var(--ease-smooth);
   visibility: hidden;
@@ -731,43 +731,14 @@ html.no-loader .loader-parent { display: none; }
 }
 
 .aside-inner {
-  width: 60%;
-  padding: var(--space-9) 10%;
-  position: relative;
-}
-
-.aside-close {
-  position: absolute;
-  top: calc(-1 * var(--space-9) + var(--space-8));
-  right: 10%;
+  width: 50%;
+  height: 100%;
+  padding: var(--space-8) 10%;
   display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  font-size: var(--text-label);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-  color: var(--color-muted);
-  cursor: none;
-  transition: color var(--dur-fast);
-}
-.aside-close:hover { color: var(--color-white); }
-
-.aside-close-x {
+  flex-direction: column;
+  justify-content: center;
   position: relative;
-  width: 18px;
-  height: 18px;
-  flex-shrink: 0;
 }
-.aside-close-x::before,
-.aside-close-x::after {
-  content: '';
-  position: absolute;
-  top: 50%; left: 0;
-  width: 100%; height: 1px;
-  background: currentColor;
-}
-.aside-close-x::before { transform: rotate(45deg); }
-.aside-close-x::after  { transform: rotate(-45deg); }
 
 .aside-list { list-style: none; }
 .aside-list li {
@@ -776,34 +747,26 @@ html.no-loader .loader-parent { display: none; }
 }
 .aside-link {
   display: inline-block;
-  font-family: var(--font-ui);
-  font-size: var(--text-aside);
+  font-family: var(--font-heading);
+  font-size: var(--text-menu);
+  line-height: var(--leading-normal);
   font-weight: var(--weight-bold);
   color: var(--color-white);
   text-transform: uppercase;
   letter-spacing: var(--tracking-tight);
-  line-height: var(--leading-normal);
-  cursor: none;
-  transition: transform 0.4s cubic-bezier(.22, 1, .36, 1);
   transform-origin: left center;
+  transition: scale 0.45s cubic-bezier(.22, 1, .36, 1);
+  cursor: none;
 }
 .aside-link:hover,
-.aside-link:focus-visible {
-  transform: scale(1.06);
-}
+.aside-link:focus-visible { scale: 1.08; }
 
 @media (max-width: 767px) {
   .aside-inner {
     width: 100%;
     padding: calc(var(--nav-h) + var(--space-7)) var(--nav-padding-side) var(--space-8);
   }
-  .aside-close {
-    position: fixed;
-    top: var(--nav-padding-top);
-    right: var(--nav-padding-side);
-    cursor: auto;
-  }
-  .aside-link { cursor: auto; font-size: var(--text-aside); }
+  .aside-link { cursor: auto; }
 }
 
 
@@ -1016,11 +979,28 @@ html.no-loader .loader-parent { display: none; }
 }
 
 
+/* Close text: one shared spot for the burger overlay and All Projects (desktop) */
+@media (min-width: 768px) {
+  .menu-list, .aside-list { margin-bottom: 0; }
+  .aside-inner { justify-content: flex-start; padding: var(--space-8) 10%; }
+  .menu-col { justify-content: flex-start; }
+  .menu-footer { margin-top: auto; }
+  .close-pin { position: fixed; left: 10vw; bottom: 180px; margin: 0; }
+  .aside-inner { width: 70%; }
+  .aside-link { white-space: nowrap; }
+}
+
+@media (max-width: 767px) {
+  .close-pin { position: fixed; left: var(--nav-padding-side); top: calc(var(--nav-h) + var(--space-3)); margin: 0; z-index: 2; }
+  .menu-col { padding-top: calc(var(--nav-h) + var(--space-3) + 4.5rem); }
+  .aside-inner { padding-top: calc(var(--nav-h) + var(--space-3) + 4.5rem); justify-content: flex-start; }
+}
+
 /* Burger stays clickable above the open menu so it closes in the same spot */
 body.menu-open .nav-bar { z-index: calc(var(--z-menu) + 1); }
 @media (min-width: 768px) {
-  .menu-parent[aria-expanded="true"] .menu-bar-1,
-  .menu-parent[aria-expanded="true"] .menu-bar-2 { background: var(--color-contact-ink); }
+  .menu-parent[aria-expanded="true"]:not([data-over="aside"]) .menu-bar-1,
+  .menu-parent[aria-expanded="true"]:not([data-over="aside"]) .menu-bar-2 { background: var(--color-contact-ink); }
 }
 @media (min-width: 768px) {
   body.menu-open .logo-main { opacity: 0; pointer-events: none; }

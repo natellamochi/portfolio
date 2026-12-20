@@ -71,10 +71,10 @@
   <div class="menu-overlay" id="menu-overlay" role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true">
     <div class="menu-col">
       <ul class="menu-list" role="list">
-        <li><a href="#"  class="menu-link" style="transition-delay:.08s">About</a></li>
-        <li><a href="#"  class="menu-link" style="transition-delay:.16s">Projects</a></li>
-        <li><button      class="menu-link" id="close-menu-btn" style="transition-delay:.24s">Close</button></li>
+        <li><a href="about.html" class="menu-link" style="transition-delay:.08s">About</a></li>
+        <li><a href="#projects" class="menu-link" id="menu-projects-link" style="transition-delay:.16s">Projects</a></li>
       </ul>
+      <button class="menu-link close-pin" id="close-menu-btn" style="transition-delay:.24s">Close</button>
       <div class="menu-footer">
         <p class="sm-menu-txt">Stay in touch</p>
         <div class="s-links">
@@ -162,22 +162,22 @@
       </div>
       <div class="project-parent" hidden data-wip="socar">
         <div class="text-hide-project">
-          <a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="link-main-port">Socar</a>
+          <a href="#" class="link-main-port">Socar</a>
         </div>
       </div>
       <div class="project-parent">
         <div class="text-hide-project">
-          <a href="https://joseph-berry-old.webflow.io/statmetrix" class="link-main-port">Examler</a>
+          <a href="#" class="link-main-port">Examler</a>
         </div>
       </div>
       <div class="project-parent">
         <div class="text-hide-project">
-          <a href="https://joseph-berry-old.webflow.io/ryan-nelson" class="link-main-port">MyZurich</a>
+          <a href="#" class="link-main-port">MyZurich</a>
         </div>
       </div>
       <div class="project-parent" hidden data-wip="hondatouch">
         <div class="text-hide-project">
-          <a href="https://joseph-berry-old.webflow.io/iconic-interiors" class="link-main-port">Honda<br>Touch</a>
+          <a href="#" class="link-main-port">Honda<br>Touch</a>
         </div>
       </div>
     </div>
@@ -260,10 +260,10 @@
 
     <!-- Card 2 -->
     <article class="mobile-project-card reveal-card" hidden data-wip="socar">
-      <a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="mobile-card-inner">
+      <a href="#" class="mobile-card-inner">
         <div class="mobile-card-meta">
           <span class="mobile-card-num">02</span>
-          <span class="mobile-card-tag">UX/UI · Webflow</span>
+          <span class="mobile-card-tag">UX/UI · Product</span>
         </div>
         <div class="mobile-card-img">
           <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ceaeaab308d516fad_port-2-min.png" alt="Socar project" loading="lazy">
@@ -278,13 +278,13 @@
 
     <!-- Card 3 -->
     <article class="mobile-project-card reveal-card">
-      <a href="https://joseph-berry-old.webflow.io/statmetrix" class="mobile-card-inner">
+      <a href="#" class="mobile-card-inner">
         <div class="mobile-card-meta">
           <span class="mobile-card-num">03</span>
           <span class="mobile-card-tag">UX/UI · Dashboard</span>
         </div>
         <div class="mobile-card-img">
-          <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291c7a2a6e554a80c59f_port-3-min.png" alt="Statmetrix project" loading="lazy">
+          <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291c7a2a6e554a80c59f_port-3-min.png" alt="Examler project" loading="lazy">
         </div>
         <span class="mobile-card-title">Examler</span>
         <div class="mobile-card-arrow">
@@ -296,7 +296,7 @@
 
     <!-- Card 4 -->
     <article class="mobile-project-card reveal-card">
-      <a href="https://joseph-berry-old.webflow.io/ryan-nelson" class="mobile-card-inner">
+      <a href="#" class="mobile-card-inner">
         <div class="mobile-card-meta">
           <span class="mobile-card-num">04</span>
           <span class="mobile-card-tag">Brand · Identity</span>
@@ -314,10 +314,10 @@
 
     <!-- Card 5 -->
     <article class="mobile-project-card reveal-card" hidden data-wip="hondatouch">
-      <a href="https://joseph-berry-old.webflow.io/iconic-interiors" class="mobile-card-inner">
+      <a href="#" class="mobile-card-inner">
         <div class="mobile-card-meta">
           <span class="mobile-card-num">05</span>
-          <span class="mobile-card-tag">Web Design · Webflow</span>
+          <span class="mobile-card-tag">Web Design · Product</span>
         </div>
         <div class="mobile-card-img">
           <img src="https://cdn.prod.website-files.com/5d28f5b286b66bc74fb8ea7b/5d9b291ca491dd7e8f3ce035_port-5-min.png" alt="HondaTouch project" loading="lazy">
@@ -359,17 +359,14 @@
        ══════════════════════════════════════════ -->
   <aside id="projects-aside" aria-label="All projects" aria-hidden="true">
     <div class="aside-inner">
-      <button class="aside-close" id="close-aside" aria-label="Close all projects">
-        <span class="aside-close-x" aria-hidden="true"></span>
-        Close
-      </button>
       <ul class="aside-list" role="list">
         <li><a href="muslim-pro.html"        class="aside-link">Muslim Pro</a></li>
-        <li hidden data-wip="socar"><a href="https://joseph-berry-old.webflow.io/the-green-butchers" class="aside-link">Socar</a></li>
-        <li><a href="https://joseph-berry-old.webflow.io/statmetrix"         class="aside-link">Examler</a></li>
-        <li><a href="https://joseph-berry-old.webflow.io/ryan-nelson"        class="aside-link">MyZurich</a></li>
-        <li hidden data-wip="hondatouch"><a href="https://joseph-berry-old.webflow.io/iconic-interiors"   class="aside-link">HondaTouch</a></li>
+        <li hidden data-wip="socar"><a href="#" class="aside-link">Socar</a></li>
+        <li><a href="#"         class="aside-link">Examler</a></li>
+        <li><a href="#"        class="aside-link">MyZurich</a></li>
+        <li hidden data-wip="hondatouch"><a href="#"   class="aside-link">HondaTouch</a></li>
       </ul>
+      <button class="aside-link close-pin" id="close-aside">Close</button>
     </div>
   </aside>
 
@@ -431,7 +428,7 @@
     const slides       = $$('.image-slide:not([hidden])');
     const NUM_PANELS   = $$('.project-parent:not([hidden])').length;
     wrapper.style.width = (NUM_PANELS * 100) + 'vw';
-    trigger.style.height = ((NUM_PANELS + 1) * 100) + 'vh';
+    if (!isMobile()) trigger.style.height = ((NUM_PANELS + 1) * 100) + 'vh';
     const counterEnd = document.querySelector('.num-sm._2');
     if (counterEnd) counterEnd.textContent = String(NUM_PANELS).padStart(2, '0');
     $$('.mobile-project-card:not([hidden]) .mobile-card-num').forEach((n, i) => { n.textContent = String(i + 1).padStart(2, '0'); });
@@ -519,9 +516,17 @@
       if (isMobile()) document.body.style.overflow = '';
     }
 
-    menuBtn.addEventListener('click', () =>
-      menuOverlay.classList.contains('open') ? closeMenu() : openMenu()
-    );
+    menuBtn.addEventListener('click', () => {
+      if (aside.classList.contains('open')) return closeAside();
+      menuOverlay.classList.contains('open') ? closeMenu() : openMenu();
+    });
+    // Menu "Projects" opens the same All Projects screen
+    const menuProjects = $('menu-projects-link');
+    if (menuProjects) menuProjects.addEventListener('click', e => {
+      e.preventDefault();
+      closeMenu();
+      openAside();
+    });
     closeMenuBtn.addEventListener('click', closeMenu);
 
     /* ─────────────────────────────────────────
@@ -533,14 +538,28 @@
     const closeAsideBtn = $('close-aside');
 
     // Declare as functions so Escape handler can reference them safely
+    // The burger turns into the same X (same spot) while All Projects is open
     function openAside() {
       aside.classList.add('open');
       aside.setAttribute('aria-hidden', 'false');
+      document.body.classList.add('menu-open');
+      menuBtn.dataset.over = 'aside';
+      menuBtn.setAttribute('aria-expanded', 'true');
+      bar1.style.transform = 'translateY(3.5px) rotate(45deg)';
+      bar2.style.transform = 'translateY(-3.5px) rotate(-45deg)';
       if (isMobile()) document.body.style.overflow = 'hidden';
     }
     function closeAside() {
+      if (!aside.classList.contains('open')) return;
       aside.classList.remove('open');
       aside.setAttribute('aria-hidden', 'true');
+      if (!menuOverlay.classList.contains('open')) {
+        document.body.classList.remove('menu-open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        bar1.style.transform = '';
+        bar2.style.transform = '';
+      }
+      delete menuBtn.dataset.over;
       if (isMobile()) document.body.style.overflow = '';
     }
 

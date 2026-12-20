@@ -203,3 +203,8 @@ html.pt-enter .p-nav     { animation: ptFade .8s ease .45s both; }
   .pm-w { font-size: clamp(22px, 7vw, 36px); line-height: 1; padding: 0 20px; }
   .p-marquee { padding: 0; }
 }
+
+/* Link pills (About page footer) */
+a.p-tag { transition: color .25s, border-color .25s; }
+a.p-tag:hover, a.p-tag:focus-visible { color: var(--color-white); border-color: var(--color-white); }
+.p-footer .p-meta { max-width: 520px; }
