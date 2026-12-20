@@ -200,8 +200,9 @@ html.pt-enter .p-nav     { animation: ptFade .8s ease .45s both; }
 
 /* Mobile: one marquee size across the site (matches the home page marquee) */
 @media (max-width: 767px) {
-  .pm-w { font-size: clamp(22px, 7vw, 36px); line-height: 1; padding: 0 20px; }
-  .p-marquee { padding: 0; }
+  .pm-w { font-family: var(--font-display); font-size: clamp(22px, 7vw, 36px); line-height: 1; padding: 0 20px; }
+  .p-marquee { padding: 10px 0; line-height: 1; }
+  .pm-track { display: flex; }
 }
 
 /* Link pills (About page footer) */
