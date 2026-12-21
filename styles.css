@@ -384,7 +384,7 @@ html.no-loader .loader-parent { display: none; }
   transition: transform 0.08s linear;
 }
 
-.float-img.planner { width: calc(var(--img-float-w) * 0.66); height: auto; }
+.float-img, .float-img-1 { height: auto; }
 
 /* Progress indicator */
 .scroll-bar-parent-1 {
