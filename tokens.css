@@ -43,6 +43,7 @@
   --weight-regular: 400;
   --weight-bold:    700;
   --weight-black:   900;
+  --weight-heading: 400;  /* Playfair Display (its lightest weight is 400) */
 
   /* Leading */
   --leading-tight:  88%;

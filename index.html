@@ -6,7 +6,7 @@
   <title>Diana Maarof — Senior Product Designer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
   <script>
     /* Intro plays on first arrival and on every refresh.
        It is skipped when the visitor comes back from another page of this site. */
@@ -26,10 +26,10 @@
     gtag('config', 'G-YX63QEHB4L');
   </script>
 
-  <link rel="stylesheet" href="tokens.css?v=4">
-  <link rel="stylesheet" href="styles.css?v=4">
-  <link rel="stylesheet" href="cursor.css?v=4">
-  <link rel="stylesheet" href="theme-light.css?v=4">
+  <link rel="stylesheet" href="tokens.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="cursor.css?v=6">
+  <link rel="stylesheet" href="theme-light.css?v=6">
   <meta name="theme-color" content="#f5f3ee">
 </head>
 <body>
@@ -74,7 +74,6 @@
         <li><a href="about.html" class="menu-link" style="transition-delay:.08s">About</a></li>
         <li><a href="#projects" class="menu-link" id="menu-projects-link" style="transition-delay:.16s">Projects</a></li>
       </ul>
-      <button class="menu-link close-pin" id="close-menu-btn" style="transition-delay:.24s">Close</button>
       <div class="menu-footer">
         <p class="sm-menu-txt">Stay in touch</p>
         <div class="s-links">
@@ -366,7 +365,6 @@
         <li><a href="myzurich.html"        class="aside-link">MyZurich</a></li>
         <li hidden data-wip="hondatouch"><a href="#"   class="aside-link">HondaTouch</a></li>
       </ul>
-      <button class="aside-link close-pin" id="close-aside">Close</button>
     </div>
   </aside>
 
@@ -491,7 +489,6 @@
     ───────────────────────────────────────── */
     const menuBtn      = $('menu-btn');
     const menuOverlay  = $('menu-overlay');
-    const closeMenuBtn = $('close-menu-btn');
     const bar1         = menuBtn.querySelector('.menu-bar-1');
     const bar2         = menuBtn.querySelector('.menu-bar-2');
 
@@ -527,7 +524,6 @@
       closeMenu();
       openAside();
     });
-    closeMenuBtn.addEventListener('click', closeMenu);
 
     /* ─────────────────────────────────────────
        ALL PROJECTS ASIDE
@@ -535,7 +531,6 @@
     const aside         = $('projects-aside');
     const allBtn        = $('all-projects-btn');
     const mobileAllBtn  = $('mobile-all-projects');
-    const closeAsideBtn = $('close-aside');
 
     // Declare as functions so Escape handler can reference them safely
     // The burger turns into the same X (same spot) while All Projects is open
@@ -565,7 +560,6 @@
 
     if (allBtn)        allBtn.addEventListener('click', openAside);
     if (mobileAllBtn)  mobileAllBtn.addEventListener('click', openAside);
-    if (closeAsideBtn) closeAsideBtn.addEventListener('click', closeAside);
 
     // Swipe-down to close aside on mobile
     let touchStartY = 0;
@@ -623,7 +617,7 @@
   })();
   </script>
 
-  <script src="cursor.js?v=4"></script>
+  <script src="cursor.js?v=6"></script>
   <script src="transition.js?v=1"></script>
 </body>
 </html>

@@ -222,7 +222,7 @@ html.no-loader .loader-parent { display: none; }
   font-family: var(--font-heading);
   font-size: var(--text-menu);
   line-height: 1.15;
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-heading);
   color: var(--color-white);
   text-transform: uppercase;
   line-height: var(--leading-normal);
@@ -460,7 +460,7 @@ html.no-loader .loader-parent { display: none; }
   color: var(--color-white);
   font-family: var(--font-heading);
   font-size: var(--text-hero);
-  font-weight: var(--weight-black);
+  font-weight: var(--weight-heading);
   line-height: var(--leading-tight);
   letter-spacing: var(--tracking-tight);
   text-transform: none;
@@ -597,7 +597,7 @@ html.no-loader .loader-parent { display: none; }
     display: block;
     font-family: var(--font-heading);
     font-size: clamp(38px, 12vw, 68px);
-    font-weight: var(--weight-black);
+    font-weight: var(--weight-heading);
     color: var(--color-white);
     text-transform: none;
     letter-spacing: var(--tracking-tight);
@@ -750,7 +750,7 @@ html.no-loader .loader-parent { display: none; }
   font-family: var(--font-heading);
   font-size: var(--text-menu);
   line-height: var(--leading-normal);
-  font-weight: var(--weight-bold);
+  font-weight: var(--weight-heading);
   color: var(--color-white);
   text-transform: uppercase;
   letter-spacing: var(--tracking-tight);
@@ -979,21 +979,9 @@ html.no-loader .loader-parent { display: none; }
 }
 
 
-/* Close text: one shared spot for the burger overlay and All Projects (desktop) */
 @media (min-width: 768px) {
-  .menu-list, .aside-list { margin-bottom: 0; }
-  .aside-inner { justify-content: flex-start; padding: var(--space-8) 10%; }
-  .menu-col { justify-content: flex-start; }
-  .menu-footer { margin-top: auto; }
-  .close-pin { position: fixed; left: 10vw; bottom: 180px; margin: 0; }
   .aside-inner { width: 70%; }
   .aside-link { white-space: nowrap; }
-}
-
-@media (max-width: 767px) {
-  .close-pin { position: fixed; left: var(--nav-padding-side); top: calc(var(--nav-h) + var(--space-3)); margin: 0; z-index: 2; }
-  .menu-col { padding-top: calc(var(--nav-h) + var(--space-3) + 4.5rem); }
-  .aside-inner { padding-top: calc(var(--nav-h) + var(--space-3) + 4.5rem); justify-content: flex-start; }
 }
 
 /* Burger stays clickable above the open menu so it closes in the same spot */

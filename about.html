@@ -7,7 +7,7 @@
   <meta name="description" content="Diana Maarof is a product designer with 8 years of professional experience, based in Kuala Lumpur, Malaysia.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
   <!-- Google Analytics -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YX63QEHB4L"></script>
   <script>
@@ -16,10 +16,10 @@
     gtag('js', new Date());
     gtag('config', 'G-YX63QEHB4L');
   </script>
-  <link rel="stylesheet" href="tokens.css?v=5">
-  <link rel="stylesheet" href="theme-light.css?v=5">
-  <link rel="stylesheet" href="cursor.css?v=4">
-  <link rel="stylesheet" href="project.css?v=5">
+  <link rel="stylesheet" href="tokens.css?v=6">
+  <link rel="stylesheet" href="theme-light.css?v=6">
+  <link rel="stylesheet" href="cursor.css?v=6">
+  <link rel="stylesheet" href="project.css?v=6">
   <script>try{if(sessionStorage.getItem("pt")){document.documentElement.classList.add("pt-enter");sessionStorage.removeItem("pt");}}catch(e){}</script>
   <meta name="theme-color" content="#F0EEF5">
 </head>
@@ -47,29 +47,6 @@
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section class="p-section">
-  <div class="p-label">Experience</div>
-  <div class="p-body">
-    <h2>Where I've worked</h2>
-    <h3>Product Designer, Muslim Pro</h3>
-    <p>Nov 2024 to Nov 2025</p>
-    <ul class="p-list"><li><span>Redesigned the Muslim Pro dashboard for 20M+ users, integrating personalisation into the core spiritual experience while balancing Gen-AI content and monetisation goals with everyday usability.</span></li><li><span>Rebuilt the fasting and menstrual tracker for women's health, translating sensitive user needs into a simplified, judgment-free interaction flow.</span></li><li><span>Aligned product and business stakeholders to reconcile competing priorities into a single user-centered roadmap, delivered on time with full team alignment.</span></li></ul>
-    <h3>Senior Product Designer, Socar</h3>
-    <p>May 2023 to Sep 2024</p>
-    <ul class="p-list"><li><span>Led initiatives to align login flows across verticals (Socar, Trevo, Dash) to identify and prioritize onboarding friction points.</span></li><li><span>Redesigned and automated the user management process with CX and TIS teams, cutting investigation time by 40% and improving user retention across three apps (Socar, Trevo, Dash).</span></li><li><span>Led the redesign of internal management platform Gearbox to improve user experience.</span></li></ul>
-    <h3>Creative Director, Ingenious Lab</h3>
-    <p>Dec 2019 to Dec 2022</p>
-    <ul class="p-list"><li><span>Led UX design and usability testing for the Zurich Motors app with alpha users, translating research findings directly into design decisions that lifted user satisfaction.</span></li><li><span>Designed the HondaTouch mobile app end-to-end, surpassing 100k+ downloads on the Play Store to date.</span></li><li><span>Served as design lead across six concurrent clients (Zurich, Toyota, Prudential, Great Eastern, Honda, SPAN), translating each into functional and business requirements.</span></li><li><span>Digitized the Great Eastern portal claims process, cutting wait times and driving a measurable lift in customer satisfaction.</span></li></ul>
-    <h3>Multimedia Designer, The London Speaker Bureau</h3>
-    <p>Aug 2016 to Aug 2019</p>
-    <ul class="p-list"><li><span>Designed weekly direct-marketing emails and newsletters, lifting click-through rate by an average of 200%.</span></li><li><span>Supported the marketing team in selling out nearly 3,000 seats for the Global Transformation Forum 2016.</span></li><li><span>Redesigned the company's speakers directory website, improving load speed and organic traffic through refined SEO.</span></li></ul>
-    <h3>UI/UX Design Trainee, Celcom Axiata</h3>
-    <p>May 2016 to Aug 2016</p>
-    <ul class="p-list"><li><span>Delivered user-centered design solutions to support business decision-making.</span></li><li><span>Produced design assets for Celcom's digital marketplace.</span></li><li><span>Advised management on brand-image considerations in product decisions.</span></li></ul>
-  </div>
-</section>
-
 <!-- ACHIEVEMENTS -->
 <section class="p-section">
   <div class="p-label">Achievements</div>
@@ -82,6 +59,21 @@
     </ul>
     <h3>Education</h3>
     <p>Bachelor (Hons.) in Interface Design, Multimedia University, Malaysia, 2015.</p>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section class="p-section">
+  <div class="p-label">Clients</div>
+  <div class="p-body">
+    <h2>Brands I've worked with</h2>
+    <ul class="p-clients" role="list">
+      <li><img src="logos/honda.svg" alt="Honda" loading="lazy"></li>
+      <li><img src="logos/zurich.svg" alt="Zurich" loading="lazy"></li>
+      <li><img src="logos/great-eastern.svg" alt="Great Eastern" loading="lazy"></li>
+      <li><img src="logos/socar.svg" alt="Socar" loading="lazy"></li>
+      <li><img src="logos/muslim-pro.svg" alt="Muslim Pro" loading="lazy"></li>
+    </ul>
   </div>
 </section>
 
@@ -112,7 +104,16 @@
   <p class="p-copy">© Diana Maarof · Kuala Lumpur, MY</p>
 </footer>
 
-<script src="cursor.js?v=4"></script>
+<script>
+/* Logo fallback: try .png, then show the client name as text */
+document.querySelectorAll('.p-clients img').forEach(function(img){
+  img.addEventListener('error',function(){
+    if(img.src.slice(-4)==='.svg'){img.src=img.src.replace(/\.svg$/,'.png');}
+    else{var s=document.createElement('span');s.textContent=img.alt;img.replaceWith(s);}
+  });
+});
+</script>
+<script src="cursor.js?v=6"></script>
 <script src="transition.js?v=1"></script>
 </body>
 </html>
