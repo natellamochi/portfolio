@@ -384,6 +384,8 @@ html.no-loader .loader-parent { display: none; }
   transition: transform 0.08s linear;
 }
 
+.float-img.planner { width: calc(var(--img-float-w) * 0.66); height: auto; }
+
 /* Progress indicator */
 .scroll-bar-parent-1 {
   position: absolute;
@@ -588,6 +590,7 @@ html.no-loader .loader-parent { display: none; }
     object-fit: cover;
     transition: transform 0.6s var(--ease-out);
   }
+  .mobile-card-img img.contain { object-fit: contain; padding: 8px 0; }
   .mobile-project-card:active .mobile-card-img img {
     transform: scale(1.04);
   }
