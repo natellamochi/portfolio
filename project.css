@@ -220,3 +220,6 @@ a.p-tag:hover, a.p-tag:focus-visible { color: var(--color-white); border-color: 
 .p-clients img { max-width: 100%; max-height: 40px; width: auto; height: auto; object-fit: contain; filter: grayscale(1) contrast(0); opacity: .85; }
 .p-clients li span { font-family: var(--font-heading); font-weight: var(--weight-heading); font-size: 22px; color: var(--color-white); text-align: center; }
 @media (max-width: 767px) { .p-clients { grid-template-columns: repeat(2, 1fr); } .p-clients li { height: 90px; } }
+
+.p-figure video { width: 100%; height: auto; display: block; border-radius: 12px; background: var(--color-surface-2); }
+.p-body .p-card + .p-figure, .p-body .p-figure + .p-card { margin-top: 28px; }
