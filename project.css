@@ -224,3 +224,14 @@ a.p-tag:hover, a.p-tag:focus-visible { color: var(--color-white); border-color: 
 
 .p-figure video { width: 100%; height: auto; display: block; border-radius: 12px; background: var(--color-surface-2); }
 .p-body .p-card + .p-figure, .p-body .p-figure + .p-card { margin-top: 28px; }
+
+/* Image galleries and narrow phone screenshots (case studies) */
+.p-gallery { display: grid; gap: 20px; margin: 32px 0; align-items: start; }
+.p-gallery.cols-4 { grid-template-columns: repeat(4, 1fr); }
+.p-gallery.cols-3 { grid-template-columns: repeat(3, 1fr); }
+.p-gallery .p-figure { margin: 0; }
+.p-split .p-figure.narrow { margin-top: 20px; }
+@media (max-width: 767px) {
+  .p-gallery.cols-4 { grid-template-columns: repeat(2, 1fr); }
+  .p-gallery.cols-3 { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+}
