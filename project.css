@@ -250,3 +250,6 @@ a.p-tag:hover, a.p-tag:focus-visible { color: var(--color-white); border-color: 
 .p-proto .p-embed-note { margin: 0; }
 
 .p-figure.has-img.medium img { max-width: 560px; }
+
+/* Placeholders waiting for real images stay hidden */
+[data-wip][hidden] { display: none !important; }
