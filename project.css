@@ -235,3 +235,12 @@ a.p-tag:hover, a.p-tag:focus-visible { color: var(--color-white); border-color: 
   .p-gallery.cols-4 { grid-template-columns: repeat(2, 1fr); }
   .p-gallery.cols-3 { grid-template-columns: repeat(3, 1fr); gap: 10px; }
 }
+
+/* Hero phone image and Figma prototype embed */
+.p-figure.hero-phone { text-align: center; }
+.p-figure.hero-phone img { width: auto; max-width: 100%; max-height: 78vh; margin: 0 auto; }
+.p-embed { position: relative; width: 100%; aspect-ratio: 16 / 9; margin: 32px 0 12px; border: 1px solid var(--color-border); border-radius: 12px; overflow: hidden; }
+.p-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+.p-embed-note a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 767px) { .p-embed { aspect-ratio: 4 / 5; } }
