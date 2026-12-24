@@ -248,3 +248,5 @@ a.p-tag:hover, a.p-tag:focus-visible { color: var(--color-white); border-color: 
 .p-proto { padding-top: 8vh; padding-bottom: 8vh; }
 .p-proto .p-embed { margin-top: 20px; background: var(--color-bg); border: none; }
 .p-proto .p-embed-note { margin: 0; }
+
+.p-figure.has-img.medium img { max-width: 560px; }

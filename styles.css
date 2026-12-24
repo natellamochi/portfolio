@@ -1000,3 +1000,14 @@ body.menu-open .nav-bar { z-index: calc(var(--z-menu) + 1); }
 }
 
 .mobile-card-arrow-icon { font-variant-emoji: text; font-family: 'Helvetica Neue', Arial, sans-serif; }
+
+
+/* Muslim Pro and MyZurich mock-ups sit a little smaller than the rest */
+#slide-0 .img-child-1, #slide-3 .img-child-1 { scale: 0.85; }
+
+/* Mobile: mock-ups without a frame, never cropped */
+@media (max-width: 767px) {
+  .mobile-card-img.bare { aspect-ratio: auto; height: 240px; background: none; border-radius: 0; overflow: visible; }
+  .mobile-card-img.bare img { object-fit: contain; padding: 0; }
+  .mobile-project-card:active .mobile-card-img.bare img { transform: none; }
+}
