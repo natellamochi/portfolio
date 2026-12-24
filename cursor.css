@@ -37,20 +37,6 @@
 }
 
 
-/* ============================================================
-   ROTATING SCROLL SVG  (desktop only)
-   ============================================================ */
-#scroll-svg {
-  position: fixed;
-  width: var(--scroll-svg-size);
-  height: var(--scroll-svg-size);
-  pointer-events: none;
-  z-index: var(--z-content);
-  top: 0; left: 0;
-  will-change: transform;
-  transition: opacity var(--dur-mid);
-}
-@media (max-width: 767px) { #scroll-svg { display: none; } }
 
 
 /* Hide the system cursor wherever the custom one is running */
@@ -60,7 +46,6 @@
 }
 
 /* Hidden until the first mouse move so it doesn't sit in the corner */
-#cursor-dot, #cursor-ring, #scroll-svg { opacity: 0; }
+#cursor-dot, #cursor-ring { opacity: 0; }
 html.cursor-live #cursor-dot,
-html.cursor-live #cursor-ring,
-html.cursor-live #scroll-svg { opacity: 1; }
+html.cursor-live #cursor-ring { opacity: 1; }

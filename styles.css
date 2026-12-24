@@ -971,7 +971,6 @@ html.no-loader .loader-parent { display: none; }
 @media print {
   .loader-parent,
   #cursor-dot, #cursor-ring,
-  #scroll-svg,
   .bg-text-parent,
   .scroll-indicator,
   .footer-parent,
